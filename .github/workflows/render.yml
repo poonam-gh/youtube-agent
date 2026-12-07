@@ -40,7 +40,7 @@ jobs:
           google-chrome --version || true
 
       - name: Python deps
-        run: pip install -q numpy scipy kokoro-onnx faster-whisper
+        run: pip install -q -r requirements.txt
 
       - name: Cache voice + whisper models
         uses: actions/cache@v4
