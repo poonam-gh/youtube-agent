@@ -1,0 +1,116 @@
+name: daily
+
+# One Short a day, unattended: pick the next queued video, gate it against the
+# channel's back catalogue, render, host, publish, and record the result.
+#
+# Publishing needs PUBLISH_URL + PUBLISH_TOKEN (see PUBLISH.md). Without them the
+# run still renders and keeps the file as an artifact, then says so.
+
+on:
+  schedule:
+    - cron: "30 11 * * *"        # 17:00 Asia/Kolkata
+  workflow_dispatch:
+
+concurrency:
+  group: daily-publish
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: System deps
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+
+      - name: Python deps
+        run: pip install -q -r requirements.txt
+
+      - name: Cache voice + whisper models
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.faceless-shorts/kokoro
+            ~/.cache/huggingface
+          key: models-kokoro-whisper-v1
+
+      - name: Fetch models (no-op when cached)
+        run: |
+          python pipeline/voice.py --download
+          python -c "from faster_whisper import WhisperModel; WhisperModel('small.en', device='cpu', compute_type='int8')"
+
+      - name: Select the next video
+        id: pick
+        run: |
+          set +e
+          SLUG=$(python3 scripts/next_video.py)
+          if [ -z "$SLUG" ]; then
+            echo "queue is empty (nothing written, or everything is published or duplicate)"
+            python3 scripts/next_video.py --why
+            echo "slug=" >> "$GITHUB_OUTPUT"
+          else
+            echo "picked $SLUG"
+            echo "slug=$SLUG" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Render
+        if: steps.pick.outputs.slug != ''
+        env:
+          SLUG: ${{ steps.pick.outputs.slug }}
+        run: |
+          chmod +x scripts/render.sh scripts/publish.sh
+          ./scripts/render.sh "$SLUG"
+
+      - name: Publish
+        id: publish
+        if: steps.pick.outputs.slug != ''
+        env:
+          SLUG: ${{ steps.pick.outputs.slug }}
+          PUBLISH_URL: ${{ secrets.PUBLISH_URL }}
+          PUBLISH_TOKEN: ${{ secrets.PUBLISH_TOKEN }}
+        run: |
+          if [ -z "${PUBLISH_URL:-}" ]; then
+            echo "::warning::PUBLISH_URL is not set, so nothing was uploaded. The render is kept as an artifact. See PUBLISH.md."
+            exit 0
+          fi
+          ./scripts/publish.sh "$SLUG" | tee publish.out
+
+      - name: Record the result
+        if: steps.pick.outputs.slug != ''
+        env:
+          SLUG: ${{ steps.pick.outputs.slug }}
+        run: |
+          python3 scripts/record.py "$SLUG" || {
+            echo "::warning::nothing to record (publish did not return an id)"
+            exit 0
+          }
+          git config user.name  "youtube-agent"
+          git config user.email "actions@users.noreply.github.com"
+          git add videos/*/meta.json channel-index.json published.jsonl
+          git commit -m "publish: $(python3 -c "import json;print(json.load(open('videos/$SLUG/meta.json'))['title'])")" || exit 0
+          git push
+
+      - name: Keep the render
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-${{ github.run_id }}
+          path: work/*/renders/*.mp4
+          if-no-files-found: warn
+          retention-days: 7

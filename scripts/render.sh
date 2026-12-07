@@ -38,7 +38,7 @@ END="${SECS:-$DUR}"
 OUT="${SLUG}${SECS:+-test}"
 
 export SOFTWARE_GL=1
-export QS="${QS:-&res=0.7&aa=0&shadow=1024}"
+export QS="${QS:-&res=0.6&aa=0&shadow=512}"
 export FPS="${FPS:-24}"
 
 "$PY" - "$SHARDS" "$END" > segs.txt <<'PY'
