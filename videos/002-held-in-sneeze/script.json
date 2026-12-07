@@ -1,0 +1,26 @@
+{
+  "title": "What Happens If You Hold In a Sneeze?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.26,
+  "music": "tension",
+  "sources": [
+    "A sneeze is a reflex that clears the airway; closing the mouth and nose during a sneeze raises pressure in the nasopharynx and can force air into the Eustachian tube, middle ear and sinuses.",
+    "Seto WH et al., 'Airborne transmission of severe acute respiratory syndrome coronavirus-2 to healthcare workers' / sneeze droplet studies - exhaled droplet velocity varies widely and is far lower than the popular '100 mph' figure.",
+    "BMJ Case Reports 2018: a 34-year-old man who pinched his nose and held in a sneeze suffered a spontaneous pharyngeal rupture (rare; he recovered after treatment)."
+  ],
+  "lines": [
+    { "text": "You feel a sneeze coming, so you pinch your nose and hold it in.", "caps": "You *feel a sneeze | so you *pinch | and hold it *in" },
+    { "text": "Bad idea.", "caps": "*Bad | idea" },
+    { "text": "A sneeze is a pressure wave, and you just closed the only exit.", "caps": "A sneeze | is a *pressure wave | you closed | the only *exit" },
+    { "text": "That air does not vanish. It goes looking for another way out.", "caps": "That air | does not *vanish | it looks | for another *way out" },
+    { "text": "Up the tube into your ears, and into your sinuses.", "caps": "Up the *tube | into your *ears | into your *sinuses" },
+    { "text": "And in rare cases, out through the back of your throat.", "caps": "In *rare cases | through the *back | of your *throat" },
+    { "text": "Doctors documented a man who tore his pharynx doing exactly this.", "caps": "Doctors *documented | a man who *tore | his *pharynx" },
+    { "text": "He recovered, but he was lucky.", "caps": "He *recovered | he was *lucky" },
+    { "text": "Your body sneezes to clear something out.", "caps": "Your body *sneezes | to clear | something *out" },
+    { "text": "So let it out. Into your elbow, not your hands.", "caps": "Let it *out | into your *elbow | not your *hands", "gap": 0.2 }
+  ]
+}
