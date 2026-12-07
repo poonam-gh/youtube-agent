@@ -15,6 +15,7 @@ cp -R "$ROOT/engine/." "$W"/
 cp "$ROOT/videos/$SLUG/script.json" "$W/script.json"
 cp "$ROOT/videos/$SLUG/shots.js" "$W/src/shots.js"
 cd "$W"
+mkdir -p renders review data
 
 PY="${PY:-python3}"
 
@@ -28,7 +29,7 @@ fi
 
 echo "· narration"; "$PY" "$ROOT/pipeline/voice.py" .
 echo "· word timings"; "$PY" "$ROOT/pipeline/words.py" .
-echo "· check"; node tools/capture.mjs check | tail -3
+echo "· check"; CHECK_STEP="${CHECK_STEP:-2}" node tools/capture.mjs check | tail -3
 echo "· cues"; node tools/capture.mjs cues | tail -1
 echo "· mix"; "$PY" tools/mix.py . | tail -1
 
