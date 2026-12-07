@@ -17,6 +17,15 @@ cp "$ROOT/videos/$SLUG/shots.js" "$W/src/shots.js"
 cd "$W"
 
 PY="${PY:-python3}"
+
+TITLE=$("$PY" -c "import json,sys;print(json.load(open('$ROOT/videos/$SLUG/meta.json'))['title'])")
+if [ "${ALLOW_DUPLICATE:-0}" = "1" ]; then
+  echo "· duplicate gate SKIPPED (ALLOW_DUPLICATE=1)"
+elif ! "$PY" "$ROOT/scripts/dupe.py" check "$TITLE" --index "$ROOT/channel-index.json"; then
+  echo "refusing to render: this topic is already on the channel" >&2
+  exit 3
+fi
+
 echo "· narration"; "$PY" "$ROOT/pipeline/voice.py" .
 echo "· word timings"; "$PY" "$ROOT/pipeline/words.py" .
 echo "· check"; node tools/capture.mjs check | tail -3
