@@ -17,8 +17,6 @@ on:
         description: "render quality overrides, e.g. &res=0.55&aa=0&shadow=512"
         required: false
         default: ""
-  schedule:
-    - cron: "30 11 * * *"   # 17:00 Asia/Kolkata
 
 concurrency:
   group: render-${{ github.ref }}
