@@ -13,6 +13,10 @@ on:
         description: "true = bypass the duplicate gate (only for re-rendering an existing video)"
         required: false
         default: "false"
+      qs:
+        description: "render quality overrides, e.g. &res=0.55&aa=0&shadow=512"
+        required: false
+        default: ""
   schedule:
     - cron: "30 11 * * *"   # 17:00 Asia/Kolkata
 
@@ -64,6 +68,7 @@ jobs:
           SLUG: ${{ github.event.inputs.slug || '001-swallowed-gum' }}
           SECONDS_LIMIT: ${{ github.event.inputs.seconds || '' }}
           ALLOW_DUPLICATE: ${{ github.event.inputs.allow_duplicate == 'true' && '1' || '0' }}
+          QS: ${{ github.event.inputs.qs || '' }}
         run: |
           chmod +x scripts/render.sh
           ./scripts/render.sh "$SLUG" "$SECONDS_LIMIT"
