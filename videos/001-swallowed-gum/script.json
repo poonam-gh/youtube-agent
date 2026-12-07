@@ -1,0 +1,65 @@
+{
+  "title": "What Happens If You Swallow Your Gum?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.26,
+  "music": "tension",
+  "sources": [
+    "Gum base is a mix of elastomers, resins, waxes and emulsifiers that human digestive enzymes cannot break down; the bolus is propelled by peristalsis and passed in stool.",
+    "Dorterler ME et al., 'Bezoar types in children and aetiological factors affecting bezoar formation', Afr J Paediatr Surg 2023;20(1):8-11 (gum bezoars form in children with repeated, heavy ingestion and can cause obstruction).",
+    "General physiology of gastrointestinal peristalsis: smooth-muscle waves move luminal contents regardless of digestibility."
+  ],
+  "lines": [
+    {
+      "text": "You swallowed your gum, so now it sits in your stomach for seven years.",
+      "caps": "You *swallowed | your *gum | sits in your *stomach | for *seven years"
+    },
+    {
+      "text": "That is not what happens.",
+      "caps": "That is *not | what *happens"
+    },
+    {
+      "text": "Chewing gum is rubber, wax, and resin.",
+      "caps": "Chewing gum | is *rubber, wax | and *resin"
+    },
+    {
+      "text": "Your stomach has no way to break any of that down.",
+      "caps": "Your *stomach | can't *break | any of that *down"
+    },
+    {
+      "text": "So it does not dissolve. It just waits.",
+      "caps": "It does *not | *dissolve | it just *waits"
+    },
+    {
+      "text": "But your gut is not a bath. It is a conveyor belt.",
+      "caps": "Your gut | is a *conveyor belt"
+    },
+    {
+      "text": "Waves of muscle push everything forward, gum included,",
+      "caps": "*Waves of muscle | push it *forward"
+    },
+    {
+      "text": "and it leaves your body in a day or two.",
+      "caps": "Out in | a *day or two"
+    },
+    {
+      "text": "But there is a real version of this story.",
+      "caps": "There is a *real | version of *this"
+    },
+    {
+      "text": "Kids who swallow pack after pack can build a sticky lump,",
+      "caps": "Kids who *swallow | *pack after pack | a sticky *lump"
+    },
+    {
+      "text": "and that lump can block the gut.",
+      "caps": "That *lump | can *block | the gut"
+    },
+    {
+      "text": "One piece? It is just passing through.",
+      "caps": "One *piece | just *passing through",
+      "gap": 0.2
+    }
+  ]
+}

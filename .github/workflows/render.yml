@@ -1,0 +1,73 @@
+name: render
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "video folder under videos/ (e.g. 001-swallowed-gum)"
+        required: true
+      seconds:
+        description: "render only the first N seconds (smoke test). empty = full video"
+        required: false
+        default: "8"
+  schedule:
+    - cron: "30 11 * * *"   # 17:00 Asia/Kolkata
+
+concurrency:
+  group: render-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: System deps
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          command -v google-chrome || command -v chromium || echo "NO CHROME"
+          google-chrome --version || true
+
+      - name: Python deps
+        run: pip install -q numpy scipy kokoro-onnx faster-whisper
+
+      - name: Cache voice + whisper models
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.faceless-shorts/kokoro
+            ~/.cache/huggingface
+          key: models-kokoro-whisper-v1
+
+      - name: Fetch models (no-op when cached)
+        run: |
+          python pipeline/voice.py --download
+          python -c "from faster_whisper import WhisperModel; WhisperModel('small.en', device='cpu', compute_type='int8')"
+
+      - name: Render
+        env:
+          SLUG: ${{ github.event.inputs.slug || '001-swallowed-gum' }}
+          SECONDS_LIMIT: ${{ github.event.inputs.seconds || '' }}
+        run: |
+          chmod +x scripts/render.sh
+          ./scripts/render.sh "$SLUG" "$SECONDS_LIMIT"
+
+      - name: Upload artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: render-${{ github.run_id }}
+          path: work/*/renders/*.mp4
+          if-no-files-found: warn
+          retention-days: 7
