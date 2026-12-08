@@ -1,0 +1,56 @@
+{
+  "title": "What Happens If You Pluck a Grey Hair?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.26,
+  "music": "tension",
+  "sources": [
+    "Hair colour comes from melanocytes at the follicle base; when they stop producing melanin the shaft grows grey or white.",
+    "Plucking removes the hair and its pigment cells with it; repeated plucking can scar the follicle and stop hair growing there at all.",
+    "Plucking one grey hair does not cause neighbouring hairs to turn grey; greying is driven by genetics and age."
+  ],
+  "lines": [
+    {
+      "text": "One grey hair. You pull it out, and someone says ten more will follow.",
+      "caps": "One grey *hair | You pull it *out | and someone *says | ten more will *follow"
+    },
+    {
+      "text": "Colour comes from cells at the base of each follicle.",
+      "caps": "Colour *comes from | cells at the *base | of each *follicle"
+    },
+    {
+      "text": "When those cells stop working, the hair grows without colour.",
+      "caps": "When those cells stop *working | the hair grows without *colour"
+    },
+    {
+      "text": "Plucking does not reach the neighbours.",
+      "caps": "Plucking does not *reach | the *neighbours"
+    },
+    {
+      "text": "It only removes that one hair and its pigment cells.",
+      "caps": "It only *removes | that one *hair | and its pigment *cells"
+    },
+    {
+      "text": "So the ten-more warning is simply false.",
+      "caps": "So the *ten-more | warning is simply *false"
+    },
+    {
+      "text": "But pull the same spot often enough and it scars.",
+      "caps": "But pull the *same | spot often *enough | and it *scars"
+    },
+    {
+      "text": "A scarred follicle stops making hair at all.",
+      "caps": "A scarred *follicle | stops making hair at *all"
+    },
+    {
+      "text": "That is the only real price, and it is permanent.",
+      "caps": "That is the *only | real *price | and it is *permanent"
+    },
+    {
+      "text": "Cut it at the root instead of pulling it.",
+      "caps": "*Cut it at the | root instead of *pulling it"
+    }
+  ]
+}

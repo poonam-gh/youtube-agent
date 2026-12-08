@@ -1,0 +1,56 @@
+{
+  "title": "What Happens If You Sit For Twelve Hours a Day?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.26,
+  "music": "tension",
+  "sources": [
+    "Muscle contraction is a major driver of venous return; prolonged sitting reduces calf pump activity and pools blood in the legs.",
+    "Dunstan DW et al., 'Breaking up prolonged sitting reduces postprandial glucose and insulin responses', Diabetes Care 2012;35:976-983.",
+    "Prolonged immobility is a recognised risk factor for deep vein thrombosis, including 'eThrombosis' from desk work."
+  ],
+  "lines": [
+    {
+      "text": "Twelve hours in a chair. Your legs think you have stopped using them.",
+      "caps": "Twelve hours in a *chair | Your legs *think | you have stopped using *them"
+    },
+    {
+      "text": "Your calf muscles are a pump, and sitting switches it off.",
+      "caps": "Your calf *muscles | are a *pump | and sitting switches it *off"
+    },
+    {
+      "text": "Blood pools in the veins of your legs.",
+      "caps": "Blood *pools in the | veins of your *legs"
+    },
+    {
+      "text": "Your feet swell, and your legs feel heavy.",
+      "caps": "Your feet *swell | and your legs feel *heavy"
+    },
+    {
+      "text": "Muscles stop taking sugar out of your blood.",
+      "caps": "Muscles stop *taking | sugar out of your *blood"
+    },
+    {
+      "text": "So after a meal, your blood sugar stays higher for longer.",
+      "caps": "So after a *meal | your blood *sugar | stays higher for *longer"
+    },
+    {
+      "text": "Sit long enough and a clot can form in a deep vein.",
+      "caps": "Sit long *enough | and a *clot | can *form in a | deep *vein"
+    },
+    {
+      "text": "That is the same mechanism as long-haul flights.",
+      "caps": "That is the *same | mechanism as long-haul *flights"
+    },
+    {
+      "text": "Two minutes of walking every half hour resets it.",
+      "caps": "Two minutes of *walking | every half hour *resets it"
+    },
+    {
+      "text": "Stand up before your body has to make you.",
+      "caps": "Stand up *before | your *body has to | *make you"
+    }
+  ]
+}

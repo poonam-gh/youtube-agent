@@ -1,0 +1,56 @@
+{
+  "title": "What Happens If You Pop a Blister?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.26,
+  "music": "tension",
+  "sources": [
+    "A friction blister forms when shear force separates the epidermis from the dermis and fluid fills the gap; the roof is sterile and protective.",
+    "American Academy of Dermatology and NHS guidance: do not pop a blister; if it breaks, clean it, keep the roof in place and cover it.",
+    "Popped blisters are a recognised entry point for staphylococcal skin infection, especially in warm, sweaty feet."
+  ],
+  "lines": [
+    {
+      "text": "You feel it rubbing, and then a bubble of fluid appears.",
+      "caps": "You feel it *rubbing | and then a *bubble | of fluid *appears"
+    },
+    {
+      "text": "Your skin has split, and fluid is filling the gap to cushion it.",
+      "caps": "Your skin has *split | and fluid is *filling | the gap to *cushion it"
+    },
+    {
+      "text": "That roof is sterile, and it is doing a job.",
+      "caps": "That roof is *sterile | and it is *doing | a *job"
+    },
+    {
+      "text": "Pop it, and you open a hole straight into living tissue.",
+      "caps": "*Pop it | and you *open | a hole *straight | into living *tissue"
+    },
+    {
+      "text": "Warm, damp feet are exactly where bacteria wait.",
+      "caps": "*Warm | damp feet are *exactly | where bacteria *wait"
+    },
+    {
+      "text": "An infected blister turns red, hot and painful.",
+      "caps": "An infected blister turns *red | hot and *painful"
+    },
+    {
+      "text": "In the worst cases, the infection spreads past the skin.",
+      "caps": "In the worst *cases | the infection *spreads | past the *skin"
+    },
+    {
+      "text": "So the advice is boring and it works.",
+      "caps": "So the *advice | is boring and it *works"
+    },
+    {
+      "text": "Leave it alone, and your body reabsorbs the fluid in days.",
+      "caps": "Leave it *alone | and your *body | reabsorbs the fluid in *days"
+    },
+    {
+      "text": "If it bursts on its own, keep the roof and cover it.",
+      "caps": "If it *bursts | on its *own | keep the *roof | and *cover it"
+    }
+  ]
+}

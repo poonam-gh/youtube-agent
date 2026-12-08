@@ -1,0 +1,56 @@
+{
+  "title": "What Happens If You Swim Right After Eating?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.26,
+  "music": "tension",
+  "sources": [
+    "Splanchnic (gut) blood flow rises after a meal while skeletal muscle flow falls; the shift is modest and healthy people compensate during moderate swimming.",
+    "American Red Cross and Royal Life Saving guidance do not support a fixed one-hour rule; they advise avoiding heavy meals and alcohol before swimming.",
+    "The main drowning risks around swimming are cold shock, rip currents, and alcohol - not digestion."
+  ],
+  "lines": [
+    {
+      "text": "You just ate, and someone says wait an hour before the water.",
+      "caps": "You just *ate | and someone *says | wait an *hour | before the *water"
+    },
+    {
+      "text": "After a meal, blood is diverted to your gut.",
+      "caps": "After a *meal | blood is *diverted | to your *gut"
+    },
+    {
+      "text": "That leaves less blood for working muscles.",
+      "caps": "That leaves *less | blood for working *muscles"
+    },
+    {
+      "text": "So a heavy meal plus hard swimming can feel awful.",
+      "caps": "So a *heavy | meal plus *hard | swimming can feel *awful"
+    },
+    {
+      "text": "But the body is good at sharing, and most people are fine.",
+      "caps": "But the *body | is good at *sharing | and most people are *fine"
+    },
+    {
+      "text": "The cramp story is mostly just a story.",
+      "caps": "The cramp *story | is mostly just a *story"
+    },
+    {
+      "text": "The real dangers are cold shock, currents and alcohol.",
+      "caps": "The real *dangers | are cold *shock | currents and *alcohol"
+    },
+    {
+      "text": "Cold water can make you gasp and your heart race.",
+      "caps": "Cold water can *make | you *gasp and your | heart *race"
+    },
+    {
+      "text": "That gasp, in deep water, is what kills people.",
+      "caps": "That *gasp | in deep *water | is what kills *people"
+    },
+    {
+      "text": "Eat light, skip the drinks, and enter the water slowly.",
+      "caps": "Eat *light | skip the *drinks | and enter the water *slowly"
+    }
+  ]
+}

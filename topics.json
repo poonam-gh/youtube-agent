@@ -4,92 +4,1118 @@
       "slug": "003-never-sleep",
       "title": "What Happens If You Never Sleep?",
       "description": "You can survive weeks without food. Sleep is a different kind of need - and the record of people who tried to skip it is stranger than the myth.\n\n#shorts #sleep #humanbody #science #brain #whatif #health",
-      "tags": ["never sleep", "sleep deprivation", "human body", "what happens if", "brain", "science facts", "health"],
+      "tags": [
+        "never sleep",
+        "sleep deprivation",
+        "human body",
+        "what happens if",
+        "brain",
+        "science facts",
+        "health"
+      ],
       "sources": [
         "Rechtschaffen A, Bergmann BM, 'Sleep deprivation in the rat: an update', Sleep 2002 - total sleep deprivation is fatal in rats within roughly 2-3 weeks.",
         "Krause AJ et al., 'The sleep-deprived human brain', Nat Rev Neurosci 2017;18:404-418 - attention, working memory and emotional regulation degrade within 24-48 h.",
         "Fatal familial insomnia (prion disease) is the only human condition reliably linked to death from loss of sleep; no healthy volunteer has died from voluntary sleep deprivation."
       ],
       "beats": [
-        { "kind": "hook", "text": "You can survive weeks without food, but sleep is a different kind of hunger.", "pill": "DAY 1", "col": "#FFD43B" },
-        { "kind": "xray", "text": "While you sleep, your brain runs a cleaning cycle it cannot run awake.", "label": "BRAIN", "anchor": "head", "pill": "MAINTENANCE", "col": "#4FD1E8" },
-        { "kind": "real", "text": "By the second day, attention frays and reactions slow down.", "pill": "DAY 2", "tone": 0.4, "col": "#FFD43B" },
-        { "kind": "xray", "text": "Stress hormones climb, and your blood pressure climbs with them.", "label": "HEART", "anchor": "heart", "pill": "PRESSURE UP", "col": "#FFD43B" },
-        { "kind": "real", "text": "By the third day, many people start seeing things that are not there.", "pill": "DAY 3", "tone": 0.8, "col": "#FF5A5A" },
-        { "kind": "real", "text": "Your body stops repairing itself, and old injuries start to ache again.", "pill": "REPAIRS STOP", "tone": 0.6, "col": "#FFD43B" },
-        { "kind": "warn", "text": "Keep going, and the body stops compensating.", "anchor": "chest", "pill": "BREAKDOWN", "tone": 0.9 },
-        { "kind": "real", "text": "But here is what the record actually shows.", "pill": "THE RECORD", "tone": 0.3, "col": "#FFFFFF" },
-        { "kind": "xray", "text": "No healthy person has ever died from simply staying awake.", "label": "BRAIN", "anchor": "head", "pill": "SURVIVABLE", "col": "#7CF29A" },
-        { "kind": "advice", "text": "You cannot bank sleep. You can only pay it back.", "pill": "PAY IT BACK", "col": "#7CF29A" }
+        {
+          "kind": "hook",
+          "text": "You can survive weeks without food, but sleep is a different kind of hunger.",
+          "pill": "DAY 1",
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "xray",
+          "text": "While you sleep, your brain runs a cleaning cycle it cannot run awake.",
+          "label": "BRAIN",
+          "anchor": "head",
+          "pill": "MAINTENANCE",
+          "col": "#4FD1E8"
+        },
+        {
+          "kind": "real",
+          "text": "By the second day, attention frays and reactions slow down.",
+          "pill": "DAY 2",
+          "tone": 0.4,
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "xray",
+          "text": "Stress hormones climb, and your blood pressure climbs with them.",
+          "label": "HEART",
+          "anchor": "heart",
+          "pill": "PRESSURE UP",
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "real",
+          "text": "By the third day, many people start seeing things that are not there.",
+          "pill": "DAY 3",
+          "tone": 0.8,
+          "col": "#FF5A5A"
+        },
+        {
+          "kind": "real",
+          "text": "Your body stops repairing itself, and old injuries start to ache again.",
+          "pill": "REPAIRS STOP",
+          "tone": 0.6,
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "warn",
+          "text": "Keep going, and the body stops compensating.",
+          "anchor": "chest",
+          "pill": "BREAKDOWN",
+          "tone": 0.9
+        },
+        {
+          "kind": "real",
+          "text": "But here is what the record actually shows.",
+          "pill": "THE RECORD",
+          "tone": 0.3,
+          "col": "#FFFFFF"
+        },
+        {
+          "kind": "xray",
+          "text": "No healthy person has ever died from simply staying awake.",
+          "label": "BRAIN",
+          "anchor": "head",
+          "pill": "SURVIVABLE",
+          "col": "#7CF29A"
+        },
+        {
+          "kind": "advice",
+          "text": "You cannot bank sleep. You can only pay it back.",
+          "pill": "PAY IT BACK",
+          "col": "#7CF29A"
+        }
       ]
     },
     {
       "slug": "004-seawater",
       "title": "What Happens If You Drink Seawater?",
       "description": "Thirsty and surrounded by water, drinking the ocean feels like the obvious move. It is the fastest way to dehydrate yourself.\n\n#shorts #seawater #survival #humanbody #science #whatif #dehydration",
-      "tags": ["drink seawater", "seawater", "survival", "human body", "what happens if", "dehydration", "science facts"],
+      "tags": [
+        "drink seawater",
+        "seawater",
+        "survival",
+        "human body",
+        "what happens if",
+        "dehydration",
+        "science facts"
+      ],
       "sources": [
         "Seawater averages about 3.5% salt (35 g/L); human blood is about 0.9%.",
         "The kidney's maximum urine concentration is roughly 1200 mOsm/kg, about twice seawater's osmolality - so excreting the salt costs more water than the drink provides.",
         "WHO survival guidance: do not drink seawater; it accelerates dehydration and can cause confusion and kidney strain."
       ],
       "beats": [
-        { "kind": "hook", "text": "Thirsty at sea, you drink the ocean. That is the last thing you should do.", "pill": "DON'T", "col": "#FF5A5A" },
-        { "kind": "inside", "text": "Seawater is about three and a half percent salt.", "organ": "stomach", "label": "SEAWATER", "pill": "3.5% SALT", "col": "#4FD1E8" },
-        { "kind": "xray", "text": "Your kidneys can only make urine about twice as salty as your blood.", "label": "KIDNEYS", "anchor": "gut", "pill": "THE LIMIT", "col": "#FFD43B" },
-        { "kind": "real", "text": "So the salt has to leave with water you do not have.", "pill": "WATER OUT", "tone": 0.6, "col": "#FFD43B" },
-        { "kind": "xray", "text": "Water is pulled out of your cells to dilute it.", "label": "CELLS", "anchor": "gut", "pill": "OSMOSIS", "col": "#4FD1E8" },
-        { "kind": "real", "text": "You get thirstier, not less thirsty.", "pill": "WORSE", "tone": 0.7, "col": "#FF5A5A" },
-        { "kind": "warn", "text": "Dehydration speeds up, and confusion follows it.", "anchor": "head", "pill": "CONFUSION", "tone": 0.9 },
-        { "kind": "xray", "text": "Your heart races to hold your blood pressure up.", "label": "HEART", "anchor": "heart", "pill": "STRAIN", "col": "#FFD43B" },
-        { "kind": "real", "text": "Every survival guide says the same thing.", "pill": "THE RULE", "tone": 0.3, "col": "#FFFFFF" },
-        { "kind": "advice", "text": "Fresh water, or none at all.", "pill": "FRESH ONLY", "col": "#7CF29A" }
+        {
+          "kind": "hook",
+          "text": "Thirsty at sea, you drink the ocean. That is the last thing you should do.",
+          "pill": "DON'T",
+          "col": "#FF5A5A"
+        },
+        {
+          "kind": "inside",
+          "text": "Seawater is about three and a half percent salt.",
+          "organ": "stomach",
+          "label": "SEAWATER",
+          "pill": "3.5% SALT",
+          "col": "#4FD1E8"
+        },
+        {
+          "kind": "xray",
+          "text": "Your kidneys can only make urine about twice as salty as your blood.",
+          "label": "KIDNEYS",
+          "anchor": "gut",
+          "pill": "THE LIMIT",
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "real",
+          "text": "So the salt has to leave with water you do not have.",
+          "pill": "WATER OUT",
+          "tone": 0.6,
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "xray",
+          "text": "Water is pulled out of your cells to dilute it.",
+          "label": "CELLS",
+          "anchor": "gut",
+          "pill": "OSMOSIS",
+          "col": "#4FD1E8"
+        },
+        {
+          "kind": "real",
+          "text": "You get thirstier, not less thirsty.",
+          "pill": "WORSE",
+          "tone": 0.7,
+          "col": "#FF5A5A"
+        },
+        {
+          "kind": "warn",
+          "text": "Dehydration speeds up, and confusion follows it.",
+          "anchor": "head",
+          "pill": "CONFUSION",
+          "tone": 0.9
+        },
+        {
+          "kind": "xray",
+          "text": "Your heart races to hold your blood pressure up.",
+          "label": "HEART",
+          "anchor": "heart",
+          "pill": "STRAIN",
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "real",
+          "text": "Every survival guide says the same thing.",
+          "pill": "THE RULE",
+          "tone": 0.3,
+          "col": "#FFFFFF"
+        },
+        {
+          "kind": "advice",
+          "text": "Fresh water, or none at all.",
+          "pill": "FRESH ONLY",
+          "col": "#7CF29A"
+        }
       ]
     },
     {
       "slug": "005-lightning",
       "title": "What Happens If You Get Struck By Lightning?",
       "description": "A lightning strike carries more current than a power line, in a fraction of a second. Most people who are hit actually survive it.\n\n#shorts #lightning #humanbody #science #survival #whatif #weather",
-      "tags": ["struck by lightning", "lightning strike", "human body", "what happens if", "survival", "science facts", "weather"],
+      "tags": [
+        "struck by lightning",
+        "lightning strike",
+        "human body",
+        "what happens if",
+        "survival",
+        "science facts",
+        "weather"
+      ],
       "sources": [
         "A typical cloud-to-ground strike carries 10,000-30,000 A at 100-300 MV for tens of microseconds.",
         "Cooper MA, Holle RL, 'Lightning injury mechanisms', and CDC guidance: about 90% of strike victims survive; cardiac arrest is the main immediate killer.",
         "Keraunoparalysis - transient paralysis and numbness of the limbs - is a recognised lightning-specific injury; Lichtenberg figures are fern-like skin marks."
       ],
       "beats": [
-        { "kind": "hook", "text": "A lightning bolt carries thirty thousand amps. You carry a fraction of one.", "pill": "30,000 A", "col": "#FFD43B" },
-        { "kind": "xray", "text": "The current enters, crosses the body, and exits.", "label": "PATH", "anchor": "chest", "pill": "ENTRY", "col": "#4FD1E8" },
-        { "kind": "warn", "text": "Your heart can stop in the first few seconds.", "anchor": "heart", "pill": "CARDIAC ARREST", "tone": 1.0 },
-        { "kind": "real", "text": "That is what kills most people who die from a strike.", "pill": "THE KILLER", "tone": 0.8, "col": "#FF5A5A" },
-        { "kind": "inside", "text": "The current also scrambles the nerves that tell your muscles to move.", "organ": "heart", "label": "NERVES", "pill": "SIGNALS", "col": "#4FD1E8" },
-        { "kind": "real", "text": "Survivors describe arms that will not obey them.", "pill": "PARALYSIS", "tone": 0.7, "col": "#FFD43B" },
-        { "kind": "xray", "text": "It is called keraunoparalysis, and it usually fades.", "label": "LIMBS", "anchor": "gut", "pill": "TEMPORARY", "col": "#FFD43B" },
-        { "kind": "real", "text": "Some are left with fern-shaped marks on the skin.", "pill": "LICHTENBERG", "tone": 0.5, "col": "#FFFFFF" },
-        { "kind": "xray", "text": "But about nine in ten strike victims live.", "label": "HEART", "anchor": "heart", "pill": "90% SURVIVE", "col": "#7CF29A" },
-        { "kind": "advice", "text": "If you hear thunder, you are already close enough to be hit.", "pill": "GET INSIDE", "col": "#7CF29A" }
+        {
+          "kind": "hook",
+          "text": "A lightning bolt carries thirty thousand amps. You carry a fraction of one.",
+          "pill": "30,000 A",
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "xray",
+          "text": "The current enters, crosses the body, and exits.",
+          "label": "PATH",
+          "anchor": "chest",
+          "pill": "ENTRY",
+          "col": "#4FD1E8"
+        },
+        {
+          "kind": "warn",
+          "text": "Your heart can stop in the first few seconds.",
+          "anchor": "heart",
+          "pill": "CARDIAC ARREST",
+          "tone": 1.0
+        },
+        {
+          "kind": "real",
+          "text": "That is what kills most people who die from a strike.",
+          "pill": "THE KILLER",
+          "tone": 0.8,
+          "col": "#FF5A5A"
+        },
+        {
+          "kind": "inside",
+          "text": "The current also scrambles the nerves that tell your muscles to move.",
+          "organ": "heart",
+          "label": "NERVES",
+          "pill": "SIGNALS",
+          "col": "#4FD1E8"
+        },
+        {
+          "kind": "real",
+          "text": "Survivors describe arms that will not obey them.",
+          "pill": "PARALYSIS",
+          "tone": 0.7,
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "xray",
+          "text": "It is called keraunoparalysis, and it usually fades.",
+          "label": "LIMBS",
+          "anchor": "gut",
+          "pill": "TEMPORARY",
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "real",
+          "text": "Some are left with fern-shaped marks on the skin.",
+          "pill": "LICHTENBERG",
+          "tone": 0.5,
+          "col": "#FFFFFF"
+        },
+        {
+          "kind": "xray",
+          "text": "But about nine in ten strike victims live.",
+          "label": "HEART",
+          "anchor": "heart",
+          "pill": "90% SURVIVE",
+          "col": "#7CF29A"
+        },
+        {
+          "kind": "advice",
+          "text": "If you hear thunder, you are already close enough to be hit.",
+          "pill": "GET INSIDE",
+          "col": "#7CF29A"
+        }
       ]
     },
     {
       "slug": "006-energy-drinks",
       "title": "What Happens If You Drink Three Energy Drinks?",
       "description": "Three cans is a normal afternoon for some people. It is also enough caffeine to push a resting heart into territory it was not built for.\n\n#shorts #energydrinks #caffeine #humanbody #science #whatif #heart",
-      "tags": ["energy drinks", "caffeine", "human body", "what happens if", "heart", "science facts", "health"],
+      "tags": [
+        "energy drinks",
+        "caffeine",
+        "human body",
+        "what happens if",
+        "heart",
+        "science facts",
+        "health"
+      ],
       "sources": [
         "A 250 ml energy drink typically contains 80 mg caffeine; a 500 ml can can hold 160 mg, so three large cans can exceed 450 mg.",
         "EFSA review (2015): up to 400 mg caffeine per day is not a safety concern for most healthy adults; single doses above 200 mg can raise heart rate and blood pressure acutely.",
         "Case reports (e.g. BMJ Case Reports 2019) link heavy energy-drink intake with arrhythmias in young, otherwise healthy people."
       ],
       "beats": [
-        { "kind": "hook", "text": "Three cans is a normal afternoon. It is also a lot of caffeine.", "pill": "3 CANS", "col": "#FFD43B" },
-        { "kind": "inside", "text": "Caffeine blocks the signal that tells your brain it is tired.", "organ": "stomach", "label": "CAFFEINE", "pill": "ABSORBED", "col": "#4FD1E8" },
-        { "kind": "xray", "text": "Your heart rate climbs within the first hour.", "label": "HEART", "anchor": "heart", "pill": "RATE UP", "col": "#FFD43B" },
-        { "kind": "real", "text": "Blood pressure rises too, and your hands get cold.", "pill": "VESSELS TIGHTEN", "tone": 0.5, "col": "#FFD43B" },
-        { "kind": "inside", "text": "Your kidneys start pulling water out faster.", "organ": "stomach", "label": "GUT", "pill": "DIURESIS", "col": "#4FD1E8" },
-        { "kind": "real", "text": "That is why you feel wired and thirsty at the same time.", "pill": "WIRED", "tone": 0.6, "col": "#FFFFFF" },
-        { "kind": "warn", "text": "In some people, the rhythm itself starts to slip.", "anchor": "heart", "pill": "ARRHYTHMIA", "tone": 0.9 },
-        { "kind": "xray", "text": "Case reports describe young, healthy hearts doing exactly that.", "label": "HEART", "anchor": "heart", "pill": "CASES", "col": "#FF5A5A" },
-        { "kind": "real", "text": "It is rare. It is also avoidable.", "pill": "RARE", "tone": 0.4, "col": "#FFD43B" },
-        { "kind": "advice", "text": "One can is a dose. Three is a stress test.", "pill": "ONE IS ENOUGH", "col": "#7CF29A" }
+        {
+          "kind": "hook",
+          "text": "Three cans is a normal afternoon. It is also a lot of caffeine.",
+          "pill": "3 CANS",
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "inside",
+          "text": "Caffeine blocks the signal that tells your brain it is tired.",
+          "organ": "stomach",
+          "label": "CAFFEINE",
+          "pill": "ABSORBED",
+          "col": "#4FD1E8"
+        },
+        {
+          "kind": "xray",
+          "text": "Your heart rate climbs within the first hour.",
+          "label": "HEART",
+          "anchor": "heart",
+          "pill": "RATE UP",
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "real",
+          "text": "Blood pressure rises too, and your hands get cold.",
+          "pill": "VESSELS TIGHTEN",
+          "tone": 0.5,
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "inside",
+          "text": "Your kidneys start pulling water out faster.",
+          "organ": "stomach",
+          "label": "GUT",
+          "pill": "DIURESIS",
+          "col": "#4FD1E8"
+        },
+        {
+          "kind": "real",
+          "text": "That is why you feel wired and thirsty at the same time.",
+          "pill": "WIRED",
+          "tone": 0.6,
+          "col": "#FFFFFF"
+        },
+        {
+          "kind": "warn",
+          "text": "In some people, the rhythm itself starts to slip.",
+          "anchor": "heart",
+          "pill": "ARRHYTHMIA",
+          "tone": 0.9
+        },
+        {
+          "kind": "xray",
+          "text": "Case reports describe young, healthy hearts doing exactly that.",
+          "label": "HEART",
+          "anchor": "heart",
+          "pill": "CASES",
+          "col": "#FF5A5A"
+        },
+        {
+          "kind": "real",
+          "text": "It is rare. It is also avoidable.",
+          "pill": "RARE",
+          "tone": 0.4,
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "advice",
+          "text": "One can is a dose. Three is a stress test.",
+          "pill": "ONE IS ENOUGH",
+          "col": "#7CF29A"
+        }
+      ]
+    },
+    {
+      "slug": "007-pop-a-blister",
+      "title": "What Happens If You Pop a Blister?",
+      "description": "A blister is your skin building a cushion under damage. Popping it opens a door for infection - and the fluid was not the problem.\n\n#shorts #blister #skin #humanbody #science #whatif #health",
+      "tags": [
+        "pop a blister",
+        "blister",
+        "skin",
+        "human body",
+        "what happens if",
+        "science facts",
+        "health"
+      ],
+      "sources": [
+        "A friction blister forms when shear force separates the epidermis from the dermis and fluid fills the gap; the roof is sterile and protective.",
+        "American Academy of Dermatology and NHS guidance: do not pop a blister; if it breaks, clean it, keep the roof in place and cover it.",
+        "Popped blisters are a recognised entry point for staphylococcal skin infection, especially in warm, sweaty feet."
+      ],
+      "beats": [
+        {
+          "kind": "hook",
+          "text": "You feel it rubbing, and then a bubble of fluid appears.",
+          "pill": "BLISTER",
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "inside",
+          "text": "Your skin has split, and fluid is filling the gap to cushion it.",
+          "organ": "stomach",
+          "label": "FLUID",
+          "pill": "CUSHION",
+          "col": "#4FD1E8"
+        },
+        {
+          "kind": "real",
+          "text": "That roof is sterile, and it is doing a job.",
+          "pill": "THE ROOF",
+          "tone": 0.4,
+          "col": "#7CF29A"
+        },
+        {
+          "kind": "xray",
+          "text": "Pop it, and you open a hole straight into living tissue.",
+          "label": "DERMIS",
+          "anchor": "chest",
+          "pill": "OPEN WOUND",
+          "col": "#FF5A5A"
+        },
+        {
+          "kind": "real",
+          "text": "Warm, damp feet are exactly where bacteria wait.",
+          "pill": "BACTERIA",
+          "tone": 0.7,
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "warn",
+          "text": "An infected blister turns red, hot and painful.",
+          "anchor": "chest",
+          "pill": "INFECTION",
+          "tone": 0.9
+        },
+        {
+          "kind": "xray",
+          "text": "In the worst cases, the infection spreads past the skin.",
+          "label": "SPREAD",
+          "anchor": "heart",
+          "pill": "DEEPER",
+          "col": "#FF5A5A"
+        },
+        {
+          "kind": "real",
+          "text": "So the advice is boring and it works.",
+          "pill": "THE RULE",
+          "tone": 0.3,
+          "col": "#FFFFFF"
+        },
+        {
+          "kind": "xray",
+          "text": "Leave it alone, and your body reabsorbs the fluid in days.",
+          "label": "HEALING",
+          "anchor": "chest",
+          "pill": "REABSORBS",
+          "col": "#7CF29A"
+        },
+        {
+          "kind": "advice",
+          "text": "If it bursts on its own, keep the roof and cover it.",
+          "pill": "KEEP THE ROOF",
+          "col": "#7CF29A"
+        }
+      ]
+    },
+    {
+      "slug": "008-sit-all-day",
+      "title": "What Happens If You Sit For Twelve Hours a Day?",
+      "description": "Twelve hours in a chair is not just a sore back. Blood pools, sugar stays in your bloodstream, and the legs stop doing their second job.\n\n#shorts #sitting #sedentary #humanbody #science #whatif #health",
+      "tags": [
+        "sitting all day",
+        "sedentary",
+        "human body",
+        "what happens if",
+        "blood flow",
+        "science facts",
+        "health"
+      ],
+      "sources": [
+        "Muscle contraction is a major driver of venous return; prolonged sitting reduces calf pump activity and pools blood in the legs.",
+        "Dunstan DW et al., 'Breaking up prolonged sitting reduces postprandial glucose and insulin responses', Diabetes Care 2012;35:976-983.",
+        "Prolonged immobility is a recognised risk factor for deep vein thrombosis, including 'eThrombosis' from desk work."
+      ],
+      "beats": [
+        {
+          "kind": "hook",
+          "text": "Twelve hours in a chair. Your legs think you have stopped using them.",
+          "pill": "12 HOURS",
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "xray",
+          "text": "Your calf muscles are a pump, and sitting switches it off.",
+          "label": "CALVES",
+          "anchor": "gut",
+          "pill": "PUMP OFF",
+          "col": "#4FD1E8"
+        },
+        {
+          "kind": "inside",
+          "text": "Blood pools in the veins of your legs.",
+          "organ": "heart",
+          "label": "VEINS",
+          "pill": "POOLING",
+          "col": "#4FD1E8"
+        },
+        {
+          "kind": "real",
+          "text": "Your feet swell, and your legs feel heavy.",
+          "pill": "HEAVY LEGS",
+          "tone": 0.5,
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "xray",
+          "text": "Muscles stop taking sugar out of your blood.",
+          "label": "MUSCLE",
+          "anchor": "gut",
+          "pill": "SUGAR STAYS",
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "real",
+          "text": "So after a meal, your blood sugar stays higher for longer.",
+          "pill": "SPIKES LAST",
+          "tone": 0.6,
+          "col": "#FF5A5A"
+        },
+        {
+          "kind": "warn",
+          "text": "Sit long enough and a clot can form in a deep vein.",
+          "anchor": "gut",
+          "pill": "CLOT RISK",
+          "tone": 0.9
+        },
+        {
+          "kind": "real",
+          "text": "That is the same mechanism as long-haul flights.",
+          "pill": "SAME AS FLIGHTS",
+          "tone": 0.5,
+          "col": "#FFFFFF"
+        },
+        {
+          "kind": "xray",
+          "text": "Two minutes of walking every half hour resets it.",
+          "label": "FLOW BACK",
+          "anchor": "gut",
+          "pill": "RESET",
+          "col": "#7CF29A"
+        },
+        {
+          "kind": "advice",
+          "text": "Stand up before your body has to make you.",
+          "pill": "MOVE HOURLY",
+          "col": "#7CF29A"
+        }
+      ]
+    },
+    {
+      "slug": "009-swim-after-eating",
+      "title": "What Happens If You Swim Right After Eating?",
+      "description": "Every summer someone is told to wait an hour. The real risk is not a stomach cramp - it is where your blood went after lunch.\n\n#shorts #swimming #cramp #humanbody #science #whatif #summer",
+      "tags": [
+        "swim after eating",
+        "swimming",
+        "cramp",
+        "human body",
+        "what happens if",
+        "science facts",
+        "summer"
+      ],
+      "sources": [
+        "Splanchnic (gut) blood flow rises after a meal while skeletal muscle flow falls; the shift is modest and healthy people compensate during moderate swimming.",
+        "American Red Cross and Royal Life Saving guidance do not support a fixed one-hour rule; they advise avoiding heavy meals and alcohol before swimming.",
+        "The main drowning risks around swimming are cold shock, rip currents, and alcohol - not digestion."
+      ],
+      "beats": [
+        {
+          "kind": "hook",
+          "text": "You just ate, and someone says wait an hour before the water.",
+          "pill": "THE RULE",
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "inside",
+          "text": "After a meal, blood is diverted to your gut.",
+          "organ": "stomach",
+          "label": "GUT FLOW",
+          "pill": "DIVERTED",
+          "col": "#4FD1E8"
+        },
+        {
+          "kind": "xray",
+          "text": "That leaves less blood for working muscles.",
+          "label": "MUSCLE",
+          "anchor": "gut",
+          "pill": "LESS FLOW",
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "real",
+          "text": "So a heavy meal plus hard swimming can feel awful.",
+          "pill": "HEAVY",
+          "tone": 0.5,
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "xray",
+          "text": "But the body is good at sharing, and most people are fine.",
+          "label": "BALANCE",
+          "anchor": "heart",
+          "pill": "COMPENSATES",
+          "col": "#7CF29A"
+        },
+        {
+          "kind": "real",
+          "text": "The cramp story is mostly just a story.",
+          "pill": "MOSTLY MYTH",
+          "tone": 0.3,
+          "col": "#FFFFFF"
+        },
+        {
+          "kind": "warn",
+          "text": "The real dangers are cold shock, currents and alcohol.",
+          "anchor": "heart",
+          "pill": "REAL RISKS",
+          "tone": 0.9
+        },
+        {
+          "kind": "inside",
+          "text": "Cold water can make you gasp and your heart race.",
+          "organ": "heart",
+          "label": "COLD SHOCK",
+          "pill": "GASP",
+          "col": "#4FD1E8"
+        },
+        {
+          "kind": "real",
+          "text": "That gasp, in deep water, is what kills people.",
+          "pill": "THE GASP",
+          "tone": 0.8,
+          "col": "#FF5A5A"
+        },
+        {
+          "kind": "advice",
+          "text": "Eat light, skip the drinks, and enter the water slowly.",
+          "pill": "LIGHT AND SLOW",
+          "col": "#7CF29A"
+        }
+      ]
+    },
+    {
+      "slug": "010-pluck-a-grey-hair",
+      "title": "What Happens If You Pluck a Grey Hair?",
+      "description": "The old warning says ten more will grow back. The truth about the follicle is stranger - and a little permanent.\n\n#shorts #greyhair #hair #humanbody #science #whatif #myth",
+      "tags": [
+        "pluck a grey hair",
+        "grey hair",
+        "hair",
+        "human body",
+        "what happens if",
+        "science facts",
+        "myth busted"
+      ],
+      "sources": [
+        "Hair colour comes from melanocytes at the follicle base; when they stop producing melanin the shaft grows grey or white.",
+        "Plucking removes the hair and its pigment cells with it; repeated plucking can scar the follicle and stop hair growing there at all.",
+        "Plucking one grey hair does not cause neighbouring hairs to turn grey; greying is driven by genetics and age."
+      ],
+      "beats": [
+        {
+          "kind": "hook",
+          "text": "One grey hair. You pull it out, and someone says ten more will follow.",
+          "pill": "THE MYTH",
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "inside",
+          "text": "Colour comes from cells at the base of each follicle.",
+          "organ": "stomach",
+          "label": "MELANOCYTES",
+          "pill": "PIGMENT",
+          "col": "#4FD1E8"
+        },
+        {
+          "kind": "xray",
+          "text": "When those cells stop working, the hair grows without colour.",
+          "label": "FOLLICLE",
+          "anchor": "head",
+          "pill": "NO PIGMENT",
+          "col": "#4FD1E8"
+        },
+        {
+          "kind": "real",
+          "text": "Plucking does not reach the neighbours.",
+          "pill": "NO SPREAD",
+          "tone": 0.3,
+          "col": "#7CF29A"
+        },
+        {
+          "kind": "xray",
+          "text": "It only removes that one hair and its pigment cells.",
+          "label": "ONE FOLLICLE",
+          "anchor": "head",
+          "pill": "ONE ONLY",
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "real",
+          "text": "So the ten-more warning is simply false.",
+          "pill": "FALSE",
+          "tone": 0.4,
+          "col": "#FFFFFF"
+        },
+        {
+          "kind": "warn",
+          "text": "But pull the same spot often enough and it scars.",
+          "anchor": "head",
+          "pill": "SCARRING",
+          "tone": 0.9
+        },
+        {
+          "kind": "xray",
+          "text": "A scarred follicle stops making hair at all.",
+          "label": "NO REGROWTH",
+          "anchor": "head",
+          "pill": "PERMANENT",
+          "col": "#FF5A5A"
+        },
+        {
+          "kind": "real",
+          "text": "That is the only real price, and it is permanent.",
+          "pill": "THE PRICE",
+          "tone": 0.5,
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "advice",
+          "text": "Cut it at the root instead of pulling it.",
+          "pill": "SNIP, DON'T PULL",
+          "col": "#7CF29A"
+        }
+      ]
+    },
+    {
+      "slug": "011-pill-without-water",
+      "title": "What Happens If You Swallow a Pill Without Water?",
+      "description": "A pill with no water can stall in your food pipe and start dissolving against the wall. It has a name, and it hurts.\n\n#shorts #pill #medicine #humanbody #science #whatif #health",
+      "tags": [
+        "pill without water",
+        "swallowing pills",
+        "medicine",
+        "human body",
+        "what happens if",
+        "science facts",
+        "health"
+      ],
+      "sources": [
+        "The oesophagus is a collapsible muscular tube; a dry tablet can adhere to its wall, especially at the aortic arch and left atrium where it is compressed.",
+        "Pill oesophagitis is a recognised injury from doxycycline, NSAIDs, potassium chloride and bisphosphonates lodging in the oesophagus.",
+        "Guidance: take tablets with a full glass of water and stay upright for 10-30 minutes."
+      ],
+      "beats": [
+        {
+          "kind": "hook",
+          "text": "You dry-swallow a tablet and get on with your day.",
+          "pill": "DRY",
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "inside",
+          "text": "Your food pipe is a soft tube, and it can grip a dry pill.",
+          "organ": "stomach",
+          "label": "OESOPHAGUS",
+          "pill": "STUCK",
+          "col": "#4FD1E8"
+        },
+        {
+          "kind": "xray",
+          "text": "Two places narrow it, and pills lodge there.",
+          "label": "NARROWING",
+          "anchor": "chest",
+          "pill": "LODGE",
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "real",
+          "text": "You feel a lump that will not go down.",
+          "pill": "THE LUMP",
+          "tone": 0.6,
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "inside",
+          "text": "Then the tablet starts dissolving against the wall.",
+          "organ": "stomach",
+          "label": "DISSOLVING",
+          "pill": "BURN",
+          "col": "#FF5A5A"
+        },
+        {
+          "kind": "warn",
+          "text": "That is pill oesophagitis, and it is painful.",
+          "anchor": "chest",
+          "pill": "OESOPHAGITIS",
+          "tone": 0.9
+        },
+        {
+          "kind": "xray",
+          "text": "Some drugs are far worse than others for this.",
+          "label": "IRRITANTS",
+          "anchor": "chest",
+          "pill": "SOME DRUGS",
+          "col": "#FF5A5A"
+        },
+        {
+          "kind": "real",
+          "text": "Antibiotics, painkillers, potassium, bone drugs.",
+          "pill": "THE WORST",
+          "tone": 0.6,
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "xray",
+          "text": "A full glass of water washes it straight past.",
+          "label": "CLEAR PATH",
+          "anchor": "chest",
+          "pill": "WASH DOWN",
+          "col": "#7CF29A"
+        },
+        {
+          "kind": "advice",
+          "text": "Water, and stay upright for half an hour.",
+          "pill": "WATER + UPRIGHT",
+          "col": "#7CF29A"
+        }
+      ]
+    },
+    {
+      "slug": "012-moldy-bread",
+      "title": "What Happens If You Eat Moldy Bread?",
+      "description": "Cutting the green edge off does not make the slice safe. Mold sends roots through soft food long before you see it.\n\n#shorts #mold #bread #foodsafety #science #whatif #health",
+      "tags": [
+        "moldy bread",
+        "mold",
+        "food safety",
+        "what happens if",
+        "science facts",
+        "mycotoxins",
+        "health"
+      ],
+      "sources": [
+        "Mould hyphae penetrate soft foods well beyond the visible surface; the USDA advises discarding soft cheeses, bread and cooked grains rather than trimming.",
+        "Some common bread moulds (Penicillium, Aspergillus, Rhizopus) are harmless, but Aspergillus can produce mycotoxins such as ochratoxin A.",
+        "USDA Food Safety: for hard foods with low moisture, a small margin can be cut away; for porous foods, discard the whole item."
+      ],
+      "beats": [
+        {
+          "kind": "hook",
+          "text": "There is a green spot on the loaf, so you cut around it.",
+          "pill": "CUT AROUND",
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "inside",
+          "text": "What you can see is only the fruiting body.",
+          "organ": "stomach",
+          "label": "VISIBLE MOLD",
+          "pill": "THE TIP",
+          "col": "#4FD1E8"
+        },
+        {
+          "kind": "xray",
+          "text": "The roots run through the bread, invisible.",
+          "label": "HYPHAE",
+          "anchor": "gut",
+          "pill": "ROOTS",
+          "col": "#FF5A5A"
+        },
+        {
+          "kind": "real",
+          "text": "So the slice you kept is already colonised.",
+          "pill": "ALREADY THERE",
+          "tone": 0.6,
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "inside",
+          "text": "Most bread moulds are unpleasant but not dangerous.",
+          "organ": "stomach",
+          "label": "GUT",
+          "pill": "USUALLY OK",
+          "col": "#7CF29A"
+        },
+        {
+          "kind": "warn",
+          "text": "A few produce toxins that survive cooking.",
+          "anchor": "gut",
+          "pill": "MYCOTOXINS",
+          "tone": 0.9
+        },
+        {
+          "kind": "xray",
+          "text": "Your liver has to process whatever comes through.",
+          "label": "LIVER",
+          "anchor": "gut",
+          "pill": "FILTER",
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "real",
+          "text": "That is why the rule depends on the food.",
+          "pill": "DEPENDS",
+          "tone": 0.4,
+          "col": "#FFFFFF"
+        },
+        {
+          "kind": "xray",
+          "text": "Hard cheese, cut wide. Soft bread, throw it out.",
+          "label": "THE RULE",
+          "anchor": "gut",
+          "pill": "SOFT = BIN",
+          "col": "#7CF29A"
+        },
+        {
+          "kind": "advice",
+          "text": "If it is soft and furry, it is not a trimming problem.",
+          "pill": "BIN IT",
+          "col": "#7CF29A"
+        }
+      ]
+    },
+    {
+      "slug": "013-crack-knuckles",
+      "title": "What Happens If You Crack Your Knuckles Every Day?",
+      "description": "The pop is not bone on bone. It is a bubble collapsing, and the arthritis warning is older than the evidence.\n\n#shorts #knuckles #joints #humanbody #science #whatif #myth",
+      "tags": [
+        "crack knuckles",
+        "knuckles",
+        "joints",
+        "human body",
+        "what happens if",
+        "science facts",
+        "myth busted"
+      ],
+      "sources": [
+        "Cracking a joint is cavitation: a gas-filled cavity forms and collapses in synovial fluid, producing the pop; a refractory period follows while gas redissolves.",
+        "Boutan M et al., 'Knuckle cracking and hand osteoarthritis', J Am Board Fam Med 2011 - no association between habitual knuckle cracking and osteoarthritis.",
+        "Case reports describe hand swelling and reduced grip after decades of forceful cracking; the effect is uncommon and not arthritis."
+      ],
+      "beats": [
+        {
+          "kind": "hook",
+          "text": "You crack your knuckles, and someone tells you that causes arthritis.",
+          "pill": "THE WARNING",
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "inside",
+          "text": "The pop is a gas bubble collapsing in the joint fluid.",
+          "organ": "stomach",
+          "label": "JOINT FLUID",
+          "pill": "BUBBLE",
+          "col": "#4FD1E8"
+        },
+        {
+          "kind": "xray",
+          "text": "It is called cavitation, and it is not bone grinding.",
+          "label": "JOINT",
+          "anchor": "gut",
+          "pill": "CAVITATION",
+          "col": "#4FD1E8"
+        },
+        {
+          "kind": "real",
+          "text": "That is why you cannot crack the same knuckle twice in a row.",
+          "pill": "WAIT",
+          "tone": 0.4,
+          "col": "#FFFFFF"
+        },
+        {
+          "kind": "xray",
+          "text": "Studies looked for arthritis and did not find it.",
+          "label": "CARTILAGE",
+          "anchor": "gut",
+          "pill": "NO LINK",
+          "col": "#7CF29A"
+        },
+        {
+          "kind": "real",
+          "text": "The cracking habit and the worn joint are not connected.",
+          "pill": "NOT LINKED",
+          "tone": 0.3,
+          "col": "#7CF29A"
+        },
+        {
+          "kind": "warn",
+          "text": "Force it hard enough for long enough, though, and hands complain.",
+          "anchor": "gut",
+          "pill": "STRAIN",
+          "tone": 0.8
+        },
+        {
+          "kind": "xray",
+          "text": "Swelling and weaker grip show up in a few case reports.",
+          "label": "TENDONS",
+          "anchor": "gut",
+          "pill": "RARE",
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "real",
+          "text": "Annoying, not damaging. That is the honest answer.",
+          "pill": "ANNOYING",
+          "tone": 0.4,
+          "col": "#FFFFFF"
+        },
+        {
+          "kind": "advice",
+          "text": "Crack away, gently. Your joints are not keeping score.",
+          "pill": "GENTLY",
+          "col": "#7CF29A"
+        }
+      ]
+    },
+    {
+      "slug": "014-hold-your-breath",
+      "title": "What Happens If You Hold Your Breath Too Long?",
+      "description": "The burning urge to breathe is not a lack of oxygen. It is a build-up of carbon dioxide - and the blackout comes before you feel it.\n\n#shorts #breath #breathhold #humanbody #science #whatif #freediving",
+      "tags": [
+        "hold your breath",
+        "breath holding",
+        "free diving",
+        "human body",
+        "what happens if",
+        "science facts",
+        "hypoxia"
+      ],
+      "sources": [
+        "The urge to breathe is driven mainly by rising arterial CO2 acting on brainstem chemoreceptors, not by falling oxygen.",
+        "Hypoxic blackout can occur without warning when arterial oxygen saturation falls below roughly 60%, often after hyperventilation lowers starting CO2.",
+        "Shallow water blackout kills competent swimmers; never breath-hold alone or after hyperventilation."
+      ],
+      "beats": [
+        {
+          "kind": "hook",
+          "text": "You hold your breath, and the burning starts.",
+          "pill": "THE BURN",
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "inside",
+          "text": "That burn is carbon dioxide building in your blood.",
+          "organ": "heart",
+          "label": "CO2",
+          "pill": "BUILD-UP",
+          "col": "#4FD1E8"
+        },
+        {
+          "kind": "xray",
+          "text": "Your brainstem reads it and demands air.",
+          "label": "BRAINSTEM",
+          "anchor": "head",
+          "pill": "THE ALARM",
+          "col": "#FFD43B"
+        },
+        {
+          "kind": "real",
+          "text": "So the urge is a warning, not the emergency itself.",
+          "pill": "A WARNING",
+          "tone": 0.4,
+          "col": "#FFFFFF"
+        },
+        {
+          "kind": "xray",
+          "text": "Oxygen is what actually runs out.",
+          "label": "OXYGEN",
+          "anchor": "heart",
+          "pill": "THE REAL LIMIT",
+          "col": "#FF5A5A"
+        },
+        {
+          "kind": "warn",
+          "text": "Past a point, you black out before you feel it coming.",
+          "anchor": "head",
+          "pill": "BLACKOUT",
+          "tone": 1.0
+        },
+        {
+          "kind": "inside",
+          "text": "Breathe fast first, and you lower your starting CO2.",
+          "organ": "heart",
+          "label": "HYPERVENTILATION",
+          "pill": "DELAYS THE ALARM",
+          "col": "#FF5A5A"
+        },
+        {
+          "kind": "real",
+          "text": "That removes the warning and keeps the danger.",
+          "pill": "WORSE",
+          "tone": 0.8,
+          "col": "#FF5A5A"
+        },
+        {
+          "kind": "xray",
+          "text": "This is how shallow water blackout kills strong swimmers.",
+          "label": "HYPOXIA",
+          "anchor": "head",
+          "pill": "SHALLOW WATER",
+          "col": "#FF5A5A"
+        },
+        {
+          "kind": "advice",
+          "text": "Never hold your breath alone, and never after hyperventilating.",
+          "pill": "NEVER ALONE",
+          "col": "#7CF29A"
+        }
       ]
     }
   ]
