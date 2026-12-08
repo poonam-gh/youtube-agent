@@ -1,0 +1,96 @@
+{
+  "topics": [
+    {
+      "slug": "003-never-sleep",
+      "title": "What Happens If You Never Sleep?",
+      "description": "You can survive weeks without food. Sleep is a different kind of need - and the record of people who tried to skip it is stranger than the myth.\n\n#shorts #sleep #humanbody #science #brain #whatif #health",
+      "tags": ["never sleep", "sleep deprivation", "human body", "what happens if", "brain", "science facts", "health"],
+      "sources": [
+        "Rechtschaffen A, Bergmann BM, 'Sleep deprivation in the rat: an update', Sleep 2002 - total sleep deprivation is fatal in rats within roughly 2-3 weeks.",
+        "Krause AJ et al., 'The sleep-deprived human brain', Nat Rev Neurosci 2017;18:404-418 - attention, working memory and emotional regulation degrade within 24-48 h.",
+        "Fatal familial insomnia (prion disease) is the only human condition reliably linked to death from loss of sleep; no healthy volunteer has died from voluntary sleep deprivation."
+      ],
+      "beats": [
+        { "kind": "hook", "text": "You can survive weeks without food, but sleep is a different kind of hunger.", "pill": "DAY 1", "col": "#FFD43B" },
+        { "kind": "xray", "text": "While you sleep, your brain runs a cleaning cycle it cannot run awake.", "label": "BRAIN", "anchor": "head", "pill": "MAINTENANCE", "col": "#4FD1E8" },
+        { "kind": "real", "text": "By the second day, attention frays and reactions slow down.", "pill": "DAY 2", "tone": 0.4, "col": "#FFD43B" },
+        { "kind": "xray", "text": "Stress hormones climb, and your blood pressure climbs with them.", "label": "HEART", "anchor": "heart", "pill": "PRESSURE UP", "col": "#FFD43B" },
+        { "kind": "real", "text": "By the third day, many people start seeing things that are not there.", "pill": "DAY 3", "tone": 0.8, "col": "#FF5A5A" },
+        { "kind": "real", "text": "Your body stops repairing itself, and old injuries start to ache again.", "pill": "REPAIRS STOP", "tone": 0.6, "col": "#FFD43B" },
+        { "kind": "warn", "text": "Keep going, and the body stops compensating.", "anchor": "chest", "pill": "BREAKDOWN", "tone": 0.9 },
+        { "kind": "real", "text": "But here is what the record actually shows.", "pill": "THE RECORD", "tone": 0.3, "col": "#FFFFFF" },
+        { "kind": "xray", "text": "No healthy person has ever died from simply staying awake.", "label": "BRAIN", "anchor": "head", "pill": "SURVIVABLE", "col": "#7CF29A" },
+        { "kind": "advice", "text": "You cannot bank sleep. You can only pay it back.", "pill": "PAY IT BACK", "col": "#7CF29A" }
+      ]
+    },
+    {
+      "slug": "004-seawater",
+      "title": "What Happens If You Drink Seawater?",
+      "description": "Thirsty and surrounded by water, drinking the ocean feels like the obvious move. It is the fastest way to dehydrate yourself.\n\n#shorts #seawater #survival #humanbody #science #whatif #dehydration",
+      "tags": ["drink seawater", "seawater", "survival", "human body", "what happens if", "dehydration", "science facts"],
+      "sources": [
+        "Seawater averages about 3.5% salt (35 g/L); human blood is about 0.9%.",
+        "The kidney's maximum urine concentration is roughly 1200 mOsm/kg, about twice seawater's osmolality - so excreting the salt costs more water than the drink provides.",
+        "WHO survival guidance: do not drink seawater; it accelerates dehydration and can cause confusion and kidney strain."
+      ],
+      "beats": [
+        { "kind": "hook", "text": "Thirsty at sea, you drink the ocean. That is the last thing you should do.", "pill": "DON'T", "col": "#FF5A5A" },
+        { "kind": "inside", "text": "Seawater is about three and a half percent salt.", "organ": "stomach", "label": "SEAWATER", "pill": "3.5% SALT", "col": "#4FD1E8" },
+        { "kind": "xray", "text": "Your kidneys can only make urine about twice as salty as your blood.", "label": "KIDNEYS", "anchor": "gut", "pill": "THE LIMIT", "col": "#FFD43B" },
+        { "kind": "real", "text": "So the salt has to leave with water you do not have.", "pill": "WATER OUT", "tone": 0.6, "col": "#FFD43B" },
+        { "kind": "xray", "text": "Water is pulled out of your cells to dilute it.", "label": "CELLS", "anchor": "gut", "pill": "OSMOSIS", "col": "#4FD1E8" },
+        { "kind": "real", "text": "You get thirstier, not less thirsty.", "pill": "WORSE", "tone": 0.7, "col": "#FF5A5A" },
+        { "kind": "warn", "text": "Dehydration speeds up, and confusion follows it.", "anchor": "head", "pill": "CONFUSION", "tone": 0.9 },
+        { "kind": "xray", "text": "Your heart races to hold your blood pressure up.", "label": "HEART", "anchor": "heart", "pill": "STRAIN", "col": "#FFD43B" },
+        { "kind": "real", "text": "Every survival guide says the same thing.", "pill": "THE RULE", "tone": 0.3, "col": "#FFFFFF" },
+        { "kind": "advice", "text": "Fresh water, or none at all.", "pill": "FRESH ONLY", "col": "#7CF29A" }
+      ]
+    },
+    {
+      "slug": "005-lightning",
+      "title": "What Happens If You Get Struck By Lightning?",
+      "description": "A lightning strike carries more current than a power line, in a fraction of a second. Most people who are hit actually survive it.\n\n#shorts #lightning #humanbody #science #survival #whatif #weather",
+      "tags": ["struck by lightning", "lightning strike", "human body", "what happens if", "survival", "science facts", "weather"],
+      "sources": [
+        "A typical cloud-to-ground strike carries 10,000-30,000 A at 100-300 MV for tens of microseconds.",
+        "Cooper MA, Holle RL, 'Lightning injury mechanisms', and CDC guidance: about 90% of strike victims survive; cardiac arrest is the main immediate killer.",
+        "Keraunoparalysis - transient paralysis and numbness of the limbs - is a recognised lightning-specific injury; Lichtenberg figures are fern-like skin marks."
+      ],
+      "beats": [
+        { "kind": "hook", "text": "A lightning bolt carries thirty thousand amps. You carry a fraction of one.", "pill": "30,000 A", "col": "#FFD43B" },
+        { "kind": "xray", "text": "The current enters, crosses the body, and exits.", "label": "PATH", "anchor": "chest", "pill": "ENTRY", "col": "#4FD1E8" },
+        { "kind": "warn", "text": "Your heart can stop in the first few seconds.", "anchor": "heart", "pill": "CARDIAC ARREST", "tone": 1.0 },
+        { "kind": "real", "text": "That is what kills most people who die from a strike.", "pill": "THE KILLER", "tone": 0.8, "col": "#FF5A5A" },
+        { "kind": "inside", "text": "The current also scrambles the nerves that tell your muscles to move.", "organ": "heart", "label": "NERVES", "pill": "SIGNALS", "col": "#4FD1E8" },
+        { "kind": "real", "text": "Survivors describe arms that will not obey them.", "pill": "PARALYSIS", "tone": 0.7, "col": "#FFD43B" },
+        { "kind": "xray", "text": "It is called keraunoparalysis, and it usually fades.", "label": "LIMBS", "anchor": "gut", "pill": "TEMPORARY", "col": "#FFD43B" },
+        { "kind": "real", "text": "Some are left with fern-shaped marks on the skin.", "pill": "LICHTENBERG", "tone": 0.5, "col": "#FFFFFF" },
+        { "kind": "xray", "text": "But about nine in ten strike victims live.", "label": "HEART", "anchor": "heart", "pill": "90% SURVIVE", "col": "#7CF29A" },
+        { "kind": "advice", "text": "If you hear thunder, you are already close enough to be hit.", "pill": "GET INSIDE", "col": "#7CF29A" }
+      ]
+    },
+    {
+      "slug": "006-energy-drinks",
+      "title": "What Happens If You Drink Three Energy Drinks?",
+      "description": "Three cans is a normal afternoon for some people. It is also enough caffeine to push a resting heart into territory it was not built for.\n\n#shorts #energydrinks #caffeine #humanbody #science #whatif #heart",
+      "tags": ["energy drinks", "caffeine", "human body", "what happens if", "heart", "science facts", "health"],
+      "sources": [
+        "A 250 ml energy drink typically contains 80 mg caffeine; a 500 ml can can hold 160 mg, so three large cans can exceed 450 mg.",
+        "EFSA review (2015): up to 400 mg caffeine per day is not a safety concern for most healthy adults; single doses above 200 mg can raise heart rate and blood pressure acutely.",
+        "Case reports (e.g. BMJ Case Reports 2019) link heavy energy-drink intake with arrhythmias in young, otherwise healthy people."
+      ],
+      "beats": [
+        { "kind": "hook", "text": "Three cans is a normal afternoon. It is also a lot of caffeine.", "pill": "3 CANS", "col": "#FFD43B" },
+        { "kind": "inside", "text": "Caffeine blocks the signal that tells your brain it is tired.", "organ": "stomach", "label": "CAFFEINE", "pill": "ABSORBED", "col": "#4FD1E8" },
+        { "kind": "xray", "text": "Your heart rate climbs within the first hour.", "label": "HEART", "anchor": "heart", "pill": "RATE UP", "col": "#FFD43B" },
+        { "kind": "real", "text": "Blood pressure rises too, and your hands get cold.", "pill": "VESSELS TIGHTEN", "tone": 0.5, "col": "#FFD43B" },
+        { "kind": "inside", "text": "Your kidneys start pulling water out faster.", "organ": "stomach", "label": "GUT", "pill": "DIURESIS", "col": "#4FD1E8" },
+        { "kind": "real", "text": "That is why you feel wired and thirsty at the same time.", "pill": "WIRED", "tone": 0.6, "col": "#FFFFFF" },
+        { "kind": "warn", "text": "In some people, the rhythm itself starts to slip.", "anchor": "heart", "pill": "ARRHYTHMIA", "tone": 0.9 },
+        { "kind": "xray", "text": "Case reports describe young, healthy hearts doing exactly that.", "label": "HEART", "anchor": "heart", "pill": "CASES", "col": "#FF5A5A" },
+        { "kind": "real", "text": "It is rare. It is also avoidable.", "pill": "RARE", "tone": 0.4, "col": "#FFD43B" },
+        { "kind": "advice", "text": "One can is a dose. Three is a stress test.", "pill": "ONE IS ENOUGH", "col": "#7CF29A" }
+      ]
+    }
+  ]
+}

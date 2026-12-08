@@ -1,0 +1,56 @@
+{
+  "title": "What Happens If You Drink Three Energy Drinks?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.26,
+  "music": "tension",
+  "sources": [
+    "A 250 ml energy drink typically contains 80 mg caffeine; a 500 ml can can hold 160 mg, so three large cans can exceed 450 mg.",
+    "EFSA review (2015): up to 400 mg caffeine per day is not a safety concern for most healthy adults; single doses above 200 mg can raise heart rate and blood pressure acutely.",
+    "Case reports (e.g. BMJ Case Reports 2019) link heavy energy-drink intake with arrhythmias in young, otherwise healthy people."
+  ],
+  "lines": [
+    {
+      "text": "Three cans is a normal afternoon. It is also a lot of caffeine.",
+      "caps": "Three *cans is a | normal *afternoon | It is *also | a lot of *caffeine"
+    },
+    {
+      "text": "Caffeine blocks the signal that tells your brain it is tired.",
+      "caps": "Caffeine blocks the *signal | that *tells your | brain it is *tired"
+    },
+    {
+      "text": "Your heart rate climbs within the first hour.",
+      "caps": "Your heart *rate | climbs within the first *hour"
+    },
+    {
+      "text": "Blood pressure rises too, and your hands get cold.",
+      "caps": "Blood pressure rises *too | and your hands get *cold"
+    },
+    {
+      "text": "Your kidneys start pulling water out faster.",
+      "caps": "Your kidneys *start | pulling water out *faster"
+    },
+    {
+      "text": "That is why you feel wired and thirsty at the same time.",
+      "caps": "That is *why you | feel wired and *thirsty | at the same *time"
+    },
+    {
+      "text": "In some people, the rhythm itself starts to slip.",
+      "caps": "In some *people | the rhythm *itself | starts to *slip"
+    },
+    {
+      "text": "Case reports describe young, healthy hearts doing exactly that.",
+      "caps": "Case reports describe *young | healthy hearts doing *exactly that"
+    },
+    {
+      "text": "It is rare. It is also avoidable.",
+      "caps": "It is *rare | It is also *avoidable"
+    },
+    {
+      "text": "One can is a dose. Three is a stress test.",
+      "caps": "One can is a *dose | Three is a stress *test"
+    }
+  ]
+}

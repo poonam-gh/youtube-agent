@@ -1,0 +1,56 @@
+{
+  "title": "What Happens If You Get Struck By Lightning?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.26,
+  "music": "tension",
+  "sources": [
+    "A typical cloud-to-ground strike carries 10,000-30,000 A at 100-300 MV for tens of microseconds.",
+    "Cooper MA, Holle RL, 'Lightning injury mechanisms', and CDC guidance: about 90% of strike victims survive; cardiac arrest is the main immediate killer.",
+    "Keraunoparalysis - transient paralysis and numbness of the limbs - is a recognised lightning-specific injury; Lichtenberg figures are fern-like skin marks."
+  ],
+  "lines": [
+    {
+      "text": "A lightning bolt carries thirty thousand amps. You carry a fraction of one.",
+      "caps": "A lightning *bolt | carries thirty thousand *amps | You carry a *fraction | of *one"
+    },
+    {
+      "text": "The current enters, crosses the body, and exits.",
+      "caps": "The current *enters | crosses the *body | and *exits"
+    },
+    {
+      "text": "Your heart can stop in the first few seconds.",
+      "caps": "Your heart can *stop | in the first few *seconds"
+    },
+    {
+      "text": "That is what kills most people who die from a strike.",
+      "caps": "That is *what | kills most *people | who die from a *strike"
+    },
+    {
+      "text": "The current also scrambles the nerves that tell your muscles to move.",
+      "caps": "The current *also | scrambles the *nerves | that *tell your | muscles to *move"
+    },
+    {
+      "text": "Survivors describe arms that will not obey them.",
+      "caps": "Survivors describe *arms | that will not obey *them"
+    },
+    {
+      "text": "It is called keraunoparalysis, and it usually fades.",
+      "caps": "It is called *keraunoparalysis | and it usually *fades"
+    },
+    {
+      "text": "Some are left with fern-shaped marks on the skin.",
+      "caps": "Some are *left | with fern-shaped *marks | on the *skin"
+    },
+    {
+      "text": "But about nine in ten strike victims live.",
+      "caps": "But about *nine | in ten strike victims *live"
+    },
+    {
+      "text": "If you hear thunder, you are already close enough to be hit.",
+      "caps": "If you hear *thunder | you are *already | close enough to be *hit"
+    }
+  ]
+}

@@ -1,14 +1,19 @@
 name: daily
 
-# One Short a day, unattended: pick the next queued video, gate it against the
-# channel's back catalogue, render, host, publish, and record the result.
+# Five Shorts a day, unattended: pick the next queued video, gate it against the
+# channel's back catalogue, render, upload, and record the result.
 #
-# Publishing needs PUBLISH_URL + PUBLISH_TOKEN (see PUBLISH.md). Without them the
-# run still renders and keeps the file as an artifact, then says so.
+# Publishing: YT_CLIENT_ID + YT_CLIENT_SECRET + YT_REFRESH_TOKEN (see
+# scripts/yt_auth.py) uploads straight to YouTube from the runner. Without them
+# the run falls back to the PUBLISH_URL relay, or renders and keeps an artifact.
 
 on:
   schedule:
-    - cron: "30 11 * * *"        # 17:00 Asia/Kolkata
+    - cron: "30 2 * * *"         # 08:00 Asia/Kolkata
+    - cron: "30 6 * * *"         # 12:00
+    - cron: "30 10 * * *"        # 16:00
+    - cron: "30 14 * * *"        # 20:00
+    - cron: "30 18 * * *"        # 00:00
   workflow_dispatch:
 
 concurrency:
@@ -55,6 +60,9 @@ jobs:
           python pipeline/voice.py --download
           python -c "from faster_whisper import WhisperModel; WhisperModel('small.en', device='cpu', compute_type='int8')"
 
+      - name: Build the queue from topics.json
+        run: python3 scripts/build_video.py topics.json --fill 8
+
       - name: Select the next video
         id: pick
         run: |
@@ -82,14 +90,25 @@ jobs:
         if: steps.pick.outputs.slug != ''
         env:
           SLUG: ${{ steps.pick.outputs.slug }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           PUBLISH_URL: ${{ secrets.PUBLISH_URL }}
           PUBLISH_TOKEN: ${{ secrets.PUBLISH_TOKEN }}
         run: |
-          if [ -z "${PUBLISH_URL:-}" ]; then
-            echo "::warning::PUBLISH_URL is not set, so nothing was uploaded. The render is kept as an artifact. See PUBLISH.md."
+          MP4="work/$SLUG/renders/$SLUG.mp4"
+          META="videos/$SLUG/meta.json"
+          if [ -n "${YT_REFRESH_TOKEN:-}" ]; then
+            python3 scripts/upload.py "$MP4" "$META" | tee publish.out
+            echo "::notice::uploaded $(head -1 publish.out) via the YouTube API"
             exit 0
           fi
-          ./scripts/publish.sh "$SLUG" | tee publish.out
+          if [ -n "${PUBLISH_URL:-}" ]; then
+            ./scripts/publish.sh "$SLUG" | tee publish.out
+            exit 0
+          fi
+          echo "::warning::no YouTube credentials set (YT_REFRESH_TOKEN or PUBLISH_URL), so nothing was uploaded. The render is kept as an artifact."
+          exit 0
 
       - name: Record the result
         if: steps.pick.outputs.slug != ''

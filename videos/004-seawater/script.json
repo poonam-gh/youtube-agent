@@ -1,0 +1,56 @@
+{
+  "title": "What Happens If You Drink Seawater?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.26,
+  "music": "tension",
+  "sources": [
+    "Seawater averages about 3.5% salt (35 g/L); human blood is about 0.9%.",
+    "The kidney's maximum urine concentration is roughly 1200 mOsm/kg, about twice seawater's osmolality - so excreting the salt costs more water than the drink provides.",
+    "WHO survival guidance: do not drink seawater; it accelerates dehydration and can cause confusion and kidney strain."
+  ],
+  "lines": [
+    {
+      "text": "Thirsty at sea, you drink the ocean. That is the last thing you should do.",
+      "caps": "Thirsty at *sea | you drink the *ocean | That is the *last | thing you should *do"
+    },
+    {
+      "text": "Seawater is about three and a half percent salt.",
+      "caps": "Seawater is *about | three and a *half | percent *salt"
+    },
+    {
+      "text": "Your kidneys can only make urine about twice as salty as your blood.",
+      "caps": "Your kidneys can *only | make urine *about | twice as *salty | as your *blood"
+    },
+    {
+      "text": "So the salt has to leave with water you do not have.",
+      "caps": "So the *salt | has to *leave | with water you *do | not *have"
+    },
+    {
+      "text": "Water is pulled out of your cells to dilute it.",
+      "caps": "Water is *pulled | *out of your | cells to *dilute it"
+    },
+    {
+      "text": "You get thirstier, not less thirsty.",
+      "caps": "You get *thirstier | not less *thirsty"
+    },
+    {
+      "text": "Dehydration speeds up, and confusion follows it.",
+      "caps": "Dehydration speeds *up | and confusion *follows it"
+    },
+    {
+      "text": "Your heart races to hold your blood pressure up.",
+      "caps": "Your heart *races | to *hold your | blood pressure *up"
+    },
+    {
+      "text": "Every survival guide says the same thing.",
+      "caps": "Every survival *guide | says the same *thing"
+    },
+    {
+      "text": "Fresh water, or none at all.",
+      "caps": "Fresh *water | or none at *all"
+    }
+  ]
+}

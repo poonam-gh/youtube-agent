@@ -1,0 +1,56 @@
+{
+  "title": "What Happens If You Never Sleep?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.26,
+  "music": "tension",
+  "sources": [
+    "Rechtschaffen A, Bergmann BM, 'Sleep deprivation in the rat: an update', Sleep 2002 - total sleep deprivation is fatal in rats within roughly 2-3 weeks.",
+    "Krause AJ et al., 'The sleep-deprived human brain', Nat Rev Neurosci 2017;18:404-418 - attention, working memory and emotional regulation degrade within 24-48 h.",
+    "Fatal familial insomnia (prion disease) is the only human condition reliably linked to death from loss of sleep; no healthy volunteer has died from voluntary sleep deprivation."
+  ],
+  "lines": [
+    {
+      "text": "You can survive weeks without food, but sleep is a different kind of hunger.",
+      "caps": "You can *survive | weeks without *food | but *sleep is a | different kind of *hunger"
+    },
+    {
+      "text": "While you sleep, your brain runs a cleaning cycle it cannot run awake.",
+      "caps": "While you *sleep | your brain *runs | a cleaning *cycle | it cannot run *awake"
+    },
+    {
+      "text": "By the second day, attention frays and reactions slow down.",
+      "caps": "By the second *day | attention frays and *reactions | slow *down"
+    },
+    {
+      "text": "Stress hormones climb, and your blood pressure climbs with them.",
+      "caps": "Stress hormones *climb | and your *blood | pressure climbs with *them"
+    },
+    {
+      "text": "By the third day, many people start seeing things that are not there.",
+      "caps": "By the third *day | many people *start | seeing *things that | are not *there"
+    },
+    {
+      "text": "Your body stops repairing itself, and old injuries start to ache again.",
+      "caps": "Your body stops repairing *itself | and old *injuries | start to ache *again"
+    },
+    {
+      "text": "Keep going, and the body stops compensating.",
+      "caps": "Keep *going | and the body stops *compensating"
+    },
+    {
+      "text": "But here is what the record actually shows.",
+      "caps": "But here is *what | the record actually *shows"
+    },
+    {
+      "text": "No healthy person has ever died from simply staying awake.",
+      "caps": "No healthy *person | has ever *died | from simply staying *awake"
+    },
+    {
+      "text": "You cannot bank sleep. You can only pay it back.",
+      "caps": "You cannot bank *sleep | You can *only | pay it *back"
+    }
+  ]
+}
