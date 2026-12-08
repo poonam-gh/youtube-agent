@@ -7,20 +7,55 @@
   "gap": 0.26,
   "music": "tension",
   "sources": [
-    "A sneeze is a reflex that clears the airway; closing the mouth and nose during a sneeze raises pressure in the nasopharynx and can force air into the Eustachian tube, middle ear and sinuses.",
-    "Seto WH et al., 'Airborne transmission of severe acute respiratory syndrome coronavirus-2 to healthcare workers' / sneeze droplet studies - exhaled droplet velocity varies widely and is far lower than the popular '100 mph' figure.",
-    "BMJ Case Reports 2018: a 34-year-old man who pinched his nose and held in a sneeze suffered a spontaneous pharyngeal rupture (rare; he recovered after treatment)."
+    "A sneeze is a reflex that clears the nasal airway; it is triggered by irritation of the nasal mucosa and produces a coordinated burst of air.",
+    "Pinching the nose and closing the mouth during a sneeze raises pressure in the nasopharynx, and that pressure can be redirected into the Eustachian tube, middle ear and sinuses - the reason ENT guidance advises against suppressing a sneeze.",
+    "BMJ Case Reports 2018: a 34-year-old man who pinched his nose and held in a sneeze sustained a spontaneous pharyngeal rupture; the injury is rare and he recovered after treatment."
   ],
   "lines": [
-    { "text": "You feel a sneeze coming, so you pinch your nose and hold it in.", "caps": "You *feel a sneeze | so you *pinch | and hold it *in" },
-    { "text": "Bad idea.", "caps": "*Bad | idea" },
-    { "text": "A sneeze is a pressure wave, and you just closed the only exit.", "caps": "A sneeze | is a *pressure wave | you closed | the only *exit" },
-    { "text": "That air does not vanish. It goes looking for another way out.", "caps": "That air | does not *vanish | it looks | for another *way out" },
-    { "text": "Up the tube into your ears, and into your sinuses.", "caps": "Up the *tube | into your *ears | into your *sinuses" },
-    { "text": "And in rare cases, out through the back of your throat.", "caps": "In *rare cases | through the *back | of your *throat" },
-    { "text": "Doctors documented a man who tore his pharynx doing exactly this.", "caps": "Doctors *documented | a man who *tore | his *pharynx" },
-    { "text": "He recovered, but he was lucky.", "caps": "He *recovered | he was *lucky" },
-    { "text": "Your body sneezes to clear something out.", "caps": "Your body *sneezes | to clear | something *out" },
-    { "text": "So let it out. Into your elbow, not your hands.", "caps": "Let it *out | into your *elbow | not your *hands", "gap": 0.2 }
+    {
+      "text": "You feel a sneeze coming, so you pinch your nose and clamp your mouth shut.",
+      "caps": "You *feel a sneeze | so you *pinch | your *nose"
+    },
+    {
+      "text": "Bad idea.",
+      "caps": "*Bad | idea"
+    },
+    {
+      "text": "A sneeze is a pressure wave, and you just sealed the only exit.",
+      "caps": "A sneeze | is a *pressure wave | you just *sealed | the only *exit"
+    },
+    {
+      "text": "That air does not vanish. It goes looking for another way out.",
+      "caps": "That air | does not *vanish | it looks | for another *way out"
+    },
+    {
+      "text": "Up the tube into your ears, and into your sinuses.",
+      "caps": "Up the *tube | into your *ears | into your *sinuses"
+    },
+    {
+      "text": "Usually the worst you get is a popping ear and a headache.",
+      "caps": "Usually | the worst is | a *popping ear | a *headache"
+    },
+    {
+      "text": "But sometimes the pressure has to go somewhere.",
+      "caps": "But sometimes | the *pressure | has to *go somewhere"
+    },
+    {
+      "text": "In 2018 doctors reported a man who tore the back of his throat holding one in.",
+      "caps": "In *2018 | doctors *reported | a man who *tore | his *throat"
+    },
+    {
+      "text": "He was treated, and he recovered.",
+      "caps": "He was *treated | and he *recovered"
+    },
+    {
+      "text": "Your body sneezes to clear something out, so let it.",
+      "caps": "Your body *sneezes | to *clear | something out"
+    },
+    {
+      "text": "Into your elbow, not your hands.",
+      "caps": "Into your *elbow | not your *hands",
+      "gap": 0.2
+    }
   ]
 }
