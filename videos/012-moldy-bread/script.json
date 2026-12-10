@@ -1,0 +1,56 @@
+{
+  "title": "What Happens If You Eat Moldy Bread?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.26,
+  "music": "tension",
+  "sources": [
+    "Mould hyphae penetrate soft foods well beyond the visible surface; the USDA advises discarding soft cheeses, bread and cooked grains rather than trimming.",
+    "Some common bread moulds (Penicillium, Aspergillus, Rhizopus) are harmless, but Aspergillus can produce mycotoxins such as ochratoxin A.",
+    "USDA Food Safety: for hard foods with low moisture, a small margin can be cut away; for porous foods, discard the whole item."
+  ],
+  "lines": [
+    {
+      "text": "There is a green spot on the loaf, so you cut around it.",
+      "caps": "There is a *green | spot on the *loaf | so you cut *around it"
+    },
+    {
+      "text": "What you can see is only the fruiting body.",
+      "caps": "What you can *see | is only the fruiting *body"
+    },
+    {
+      "text": "The roots run through the bread, invisible.",
+      "caps": "The roots run *through | the *bread | *invisible"
+    },
+    {
+      "text": "So the slice you kept is already colonised.",
+      "caps": "So the *slice | you kept is already *colonised"
+    },
+    {
+      "text": "Most bread moulds are unpleasant but not dangerous.",
+      "caps": "Most bread *moulds | are unpleasant but not *dangerous"
+    },
+    {
+      "text": "A few produce toxins that survive cooking.",
+      "caps": "A few *produce | toxins that survive *cooking"
+    },
+    {
+      "text": "Your liver has to process whatever comes through.",
+      "caps": "Your *liver has to | process whatever comes *through"
+    },
+    {
+      "text": "That is why the rule depends on the food.",
+      "caps": "That is *why the | rule depends on the *food"
+    },
+    {
+      "text": "Hard cheese, cut wide. Soft bread, throw it out.",
+      "caps": "Hard *cheese | cut *wide | Soft *bread | throw it *out"
+    },
+    {
+      "text": "If it is soft and furry, it is not a trimming problem.",
+      "caps": "If it is *soft | and *furry | *it is not a | trimming *problem"
+    }
+  ]
+}

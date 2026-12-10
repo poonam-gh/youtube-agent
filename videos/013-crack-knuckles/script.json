@@ -1,0 +1,56 @@
+{
+  "title": "What Happens If You Crack Your Knuckles Every Day?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.26,
+  "music": "tension",
+  "sources": [
+    "Cracking a joint is cavitation: a gas-filled cavity forms and collapses in synovial fluid, producing the pop; a refractory period follows while gas redissolves.",
+    "Boutan M et al., 'Knuckle cracking and hand osteoarthritis', J Am Board Fam Med 2011 - no association between habitual knuckle cracking and osteoarthritis.",
+    "Case reports describe hand swelling and reduced grip after decades of forceful cracking; the effect is uncommon and not arthritis."
+  ],
+  "lines": [
+    {
+      "text": "You crack your knuckles, and someone tells you that causes arthritis.",
+      "caps": "You crack your *knuckles | and someone *tells | you that causes *arthritis"
+    },
+    {
+      "text": "The pop is a gas bubble collapsing in the joint fluid.",
+      "caps": "The *pop is a | gas bubble *collapsing | in the joint *fluid"
+    },
+    {
+      "text": "It is called cavitation, and it is not bone grinding.",
+      "caps": "It is called *cavitation | *and it is not | bone *grinding"
+    },
+    {
+      "text": "That is why you cannot crack the same knuckle twice in a row.",
+      "caps": "That is *why you | cannot crack the *same | knuckle twice in a *row"
+    },
+    {
+      "text": "Studies looked for arthritis and did not find it.",
+      "caps": "Studies looked for *arthritis | and did not *find it"
+    },
+    {
+      "text": "The cracking habit and the worn joint are not connected.",
+      "caps": "The cracking *habit | and the *worn | joint are not *connected"
+    },
+    {
+      "text": "Force it hard enough for long enough, though, and hands complain.",
+      "caps": "Force it *hard | enough for long *enough | *though | and hands *complain"
+    },
+    {
+      "text": "Swelling and weaker grip show up in a few case reports.",
+      "caps": "Swelling and *weaker | grip show *up in | a few case *reports"
+    },
+    {
+      "text": "Annoying, not damaging. That is the honest answer.",
+      "caps": "*Annoying | not *damaging | That is the honest *answer"
+    },
+    {
+      "text": "Crack away, gently. Your joints are not keeping score.",
+      "caps": "Crack *away | *gently | Your *joints are not | keeping *score"
+    }
+  ]
+}

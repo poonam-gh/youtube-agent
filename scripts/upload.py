@@ -45,6 +45,8 @@ def main():
     if len(sys.argv) < 3:
         raise SystemExit("usage: upload.py <video.mp4> <meta.json>")
     video, meta_path = sys.argv[1], sys.argv[2]
+    if not os.path.isfile(video):
+        raise SystemExit(f"no such video: {video}")
     with open(meta_path) as f:
         meta = json.load(f)
 

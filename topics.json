@@ -234,9 +234,9 @@
         },
         {
           "kind": "inside",
-          "text": "The current also scrambles the nerves that tell your muscles to move.",
+          "text": "A strike can also stun the nerves that tell your heart to beat.",
           "organ": "heart",
-          "label": "NERVES",
+          "label": "HEART",
           "pill": "SIGNALS",
           "col": "#4FD1E8"
         },

@@ -26,10 +26,10 @@ function screen(p, cam) { const v = p.clone().project(cam); return [(v.x + 1) / 
 const ANCHOR = {
   head: V3(0.02, 1.60, -0.04),
   throat: V3(0.03, 1.47, 0.0),
-  chest: V3(0.0, 1.30, 0.02),
-  heart: V3(0.03, 1.34, 0.05),
-  lungs: V3(0.0, 1.36, 0.02),
-  gut: V3(0.03, 1.14, 0.03),
+  chest: V3(0.0, 1.38, 0.03),
+  heart: V3(0.03, 1.46, 0.05),
+  lungs: V3(0.0, 1.47, 0.03),
+  gut: V3(0.03, 1.24, 0.03),
 };
 const ORGANS = ['stomach', 'heart', 'lungs'];
 
@@ -131,7 +131,7 @@ export function buildTemplateShots(E, BEATS) {
         xh.pose({ spine: [-2 * Math.sin(lt * 1.6), 0, 0] });
         cam.position.copy(lerpV(V3(a.x + 0.55, a.y + 0.18, a.z + 1.35), V3(a.x + 0.3, a.y + 0.06, a.z + 0.85), p));
         cam.lookAt(a.x, a.y, a.z);
-        xray(a, { bloom: 0.6, bloomThreshold: 0.5, exposure: 0.9 }); blit();
+        xray(a, { bloom: 0.3, bloomThreshold: 0.68, exposure: 0.82 }); blit();
         if (b.label) label(b.label, 235, 560, ...screen(a, cam), eob(seg(lt, 0.15, 0.4)));
         if (b.pill) pill(b.pill, 540, 1100, eob(seg(lt, 0.12, 0.42)), pcol);
       } });

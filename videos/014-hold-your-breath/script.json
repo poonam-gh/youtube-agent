@@ -1,0 +1,56 @@
+{
+  "title": "What Happens If You Hold Your Breath Too Long?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.26,
+  "music": "tension",
+  "sources": [
+    "The urge to breathe is driven mainly by rising arterial CO2 acting on brainstem chemoreceptors, not by falling oxygen.",
+    "Hypoxic blackout can occur without warning when arterial oxygen saturation falls below roughly 60%, often after hyperventilation lowers starting CO2.",
+    "Shallow water blackout kills competent swimmers; never breath-hold alone or after hyperventilation."
+  ],
+  "lines": [
+    {
+      "text": "You hold your breath, and the burning starts.",
+      "caps": "You hold your *breath | and the burning *starts"
+    },
+    {
+      "text": "That burn is carbon dioxide building in your blood.",
+      "caps": "That burn is *carbon | dioxide building in your *blood"
+    },
+    {
+      "text": "Your brainstem reads it and demands air.",
+      "caps": "Your brainstem *reads | it and demands *air"
+    },
+    {
+      "text": "So the urge is a warning, not the emergency itself.",
+      "caps": "So the *urge | is a *warning | not the emergency *itself"
+    },
+    {
+      "text": "Oxygen is what actually runs out.",
+      "caps": "Oxygen is *what | actually runs *out"
+    },
+    {
+      "text": "Past a point, you black out before you feel it coming.",
+      "caps": "Past a *point | you black out *before | you feel it *coming"
+    },
+    {
+      "text": "Breathe fast first, and you lower your starting CO2.",
+      "caps": "Breathe fast *first | and you *lower | your starting *CO2"
+    },
+    {
+      "text": "That removes the warning and keeps the danger.",
+      "caps": "That removes the *warning | and keeps the *danger"
+    },
+    {
+      "text": "This is how shallow water blackout kills strong swimmers.",
+      "caps": "This is how *shallow | water blackout kills strong *swimmers"
+    },
+    {
+      "text": "Never hold your breath alone, and never after hyperventilating.",
+      "caps": "Never hold your breath *alone | and never after *hyperventilating"
+    }
+  ]
+}

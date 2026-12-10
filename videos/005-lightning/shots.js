@@ -29,7 +29,7 @@ const BEATS = [
   {
     "kind": "inside",
     "organ": "heart",
-    "label": "NERVES",
+    "label": "HEART",
     "pill": "SIGNALS",
     "col": "#4FD1E8"
   },

@@ -1,0 +1,56 @@
+{
+  "title": "What Happens If You Swallow a Pill Without Water?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.26,
+  "music": "tension",
+  "sources": [
+    "The oesophagus is a collapsible muscular tube; a dry tablet can adhere to its wall, especially at the aortic arch and left atrium where it is compressed.",
+    "Pill oesophagitis is a recognised injury from doxycycline, NSAIDs, potassium chloride and bisphosphonates lodging in the oesophagus.",
+    "Guidance: take tablets with a full glass of water and stay upright for 10-30 minutes."
+  ],
+  "lines": [
+    {
+      "text": "You dry-swallow a tablet and get on with your day.",
+      "caps": "You dry-swallow a *tablet | and *get on with | your *day"
+    },
+    {
+      "text": "Your food pipe is a soft tube, and it can grip a dry pill.",
+      "caps": "Your food *pipe | is a soft *tube | and it can *grip | a dry *pill"
+    },
+    {
+      "text": "Two places narrow it, and pills lodge there.",
+      "caps": "Two places *narrow it | and pills lodge *there"
+    },
+    {
+      "text": "You feel a lump that will not go down.",
+      "caps": "You feel a *lump | that will not go *down"
+    },
+    {
+      "text": "Then the tablet starts dissolving against the wall.",
+      "caps": "Then the *tablet | starts dissolving against the *wall"
+    },
+    {
+      "text": "That is pill oesophagitis, and it is painful.",
+      "caps": "That is pill *oesophagitis | and it is *painful"
+    },
+    {
+      "text": "Some drugs are far worse than others for this.",
+      "caps": "Some drugs are *far | worse than *others for this"
+    },
+    {
+      "text": "Antibiotics, painkillers, potassium, bone drugs.",
+      "caps": "*Antibiotics | *painkillers | *potassium | bone *drugs"
+    },
+    {
+      "text": "A full glass of water washes it straight past.",
+      "caps": "A full *glass | of water *washes | it straight *past"
+    },
+    {
+      "text": "Water, and stay upright for half an hour.",
+      "caps": "*Water | and stay *upright | for half an *hour"
+    }
+  ]
+}
