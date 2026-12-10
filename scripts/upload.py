@@ -113,8 +113,13 @@ def main():
                     raise SystemExit(f"chunk failed at {offset}: HTTP {e.code} {e.read().decode()}")
     if not result:
         raise SystemExit("upload finished without a response body")
+    # line 1: the bare id (the workflow echoes it in the notice)
+    # line 2: the relay's contract, so scripts/record.py can read the result
     print(result["id"])
-    print(json.dumps(result), file=sys.stderr)
+    print(json.dumps({"ok": True, "id": result["id"],
+                      "url": f"https://www.youtube.com/watch?v={result['id']}"}), file=sys.stderr)
+    print(json.dumps({"ok": True, "id": result["id"],
+                      "url": f"https://www.youtube.com/watch?v={result['id']}"}))
 
 
 if __name__ == "__main__":
