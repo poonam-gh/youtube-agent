@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#141414">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Burst">
+<title>Burst — MindBursting</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+  :root {
+    --bg: #101010; --card: #1b1b1d; --card2: #232326; --line: #2e2e33;
+    --ink: #f5f2ec; --dim: #9a9a9f; --red: #e8433f; --green: #34c759;
+    --amber: #f0b429; --blue: #4a9eff;
+    --safe: env(safe-area-inset-bottom, 0px);
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.45 -apple-system, BlinkMacSystemFont, "SF Pro Text", Inter, system-ui, sans-serif; }
+  body { padding: 0 16px calc(28px + var(--safe)); max-width: 620px; margin: 0 auto; }
+  header { display: flex; align-items: center; gap: 10px; padding: 22px 0 14px; }
+  .logo { width: 34px; height: 34px; border-radius: 10px; background: var(--red);
+    display: grid; place-items: center; font-weight: 900; font-size: 19px; }
+  header h1 { font-size: 19px; margin: 0; letter-spacing: -0.01em; }
+  header p { margin: 0; font-size: 12px; color: var(--dim); }
+  header a { margin-left: auto; color: var(--dim); font-size: 13px; text-decoration: none; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px;
+    padding: 16px; margin-bottom: 12px; }
+  .row { display: flex; align-items: center; gap: 12px; }
+  .grow { flex: 1; min-width: 0; }
+  .label { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); font-weight: 700; }
+  .big { font-size: 30px; font-weight: 800; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+  .muted { color: var(--dim); font-size: 13px; }
+  .bar { height: 9px; border-radius: 99px; background: var(--card2); overflow: hidden; margin: 12px 0 8px; }
+  .bar > i { display: block; height: 100%; border-radius: 99px; background: var(--red); transition: width .4s ease; }
+  .dot { width: 9px; height: 9px; border-radius: 99px; background: var(--dim); flex: none; }
+  .dot.green { background: var(--green); } .dot.red { background: var(--red); }
+  .dot.blue { background: var(--blue); } .dot.amber { background: var(--amber); }
+  button { font: inherit; color: var(--ink); border: 1px solid var(--line); background: var(--card2);
+    border-radius: 14px; padding: 16px; width: 100%; text-align: left; display: flex;
+    align-items: center; gap: 12px; font-weight: 650; }
+  button:active { transform: scale(.985); }
+  button.primary { background: var(--red); border-color: var(--red); color: #fff; justify-content: center; }
+  button:disabled { opacity: .5; }
+  button small { display: block; font-weight: 400; font-size: 12px; color: var(--dim); }
+  button.primary small { color: rgba(255,255,255,.85); }
+  .stack { display: grid; gap: 10px; }
+  h2 { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--dim);
+    margin: 22px 0 10px; font-weight: 700; }
+  .item { display: flex; align-items: center; gap: 12px; padding: 13px 14px; background: var(--card);
+    border: 1px solid var(--line); border-radius: 14px; margin-bottom: 8px; text-decoration: none; color: inherit; }
+  .item .t { font-size: 14px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .item .s { font-size: 12px; color: var(--dim); }
+  .item .chev { color: #6a6a70; font-size: 18px; }
+  .empty { color: var(--dim); font-size: 14px; padding: 6px 2px 10px; }
+  input { width: 100%; font: inherit; color: var(--ink); background: var(--card2);
+    border: 1px solid var(--line); border-radius: 12px; padding: 13px 14px; margin-top: 8px; }
+  input::placeholder { color: #6a6a70; }
+  a.link { color: var(--blue); text-decoration: none; }
+  code { background: var(--card2); padding: 1px 6px; border-radius: 6px; font-size: 12px; }
+  .toast { position: fixed; left: 50%; bottom: calc(22px + var(--safe)); transform: translate(-50%, 20px);
+    background: #303036; border: 1px solid var(--line); color: var(--ink); padding: 11px 16px;
+    border-radius: 99px; font-size: 13px; opacity: 0; pointer-events: none; transition: all .25s ease; max-width: 88vw; }
+  .toast.show { opacity: 1; transform: translate(-50%, 0); }
+  .hide { display: none !important; }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">B</div>
+  <div>
+    <h1>Burst</h1>
+    <p>MindBursting · Inside Out 2D</p>
+  </div>
+  <a href="https://www.youtube.com/@MindBursting/shorts" target="_blank" rel="noopener">Channel</a>
+</header>
+
+<div class="card" id="quotaCard">
+  <div class="row">
+    <div class="grow"><div class="label">Today</div></div>
+    <div class="big"><span id="todayCount">0</span><span class="muted" style="font-size:16px"> / 6</span></div>
+  </div>
+  <div class="bar"><i id="quotaBar" style="width:0%"></i></div>
+  <div class="muted" id="quotaNote">YouTube's API allows 6 uploads a day on this channel.</div>
+</div>
+
+<div class="card">
+  <div class="row">
+    <span class="dot" id="statusDot"></span>
+    <div class="grow">
+      <div id="statusTitle" style="font-weight:650">Loading…</div>
+      <div class="muted" id="statusSub">Reading GitHub</div>
+    </div>
+    <button class="hide" id="refreshBtn" style="width:auto;padding:10px 14px;border-radius:12px">↻</button>
+  </div>
+</div>
+
+<div class="stack" id="actions">
+  <button class="primary" data-fire="1"><span>Publish one now<small>render + upload on GitHub</small></span></button>
+  <button data-fire="3"><span>Publish three now<small>three topics, uploaded one after another</small></span></button>
+  <button data-fire="0"><span>Render only<small>no upload — check the video first</small></span></button>
+</div>
+<div class="muted" id="busy" style="margin-top:10px"></div>
+
+<h2>Today's videos</h2>
+<div id="todayList"><div class="empty">Nothing yet.</div></div>
+
+<h2>Recent runs</h2>
+<div id="runsList"><div class="empty">—</div></div>
+
+<div class="card" id="setupCard">
+  <div class="label">Setup · once</div>
+  <div style="margin:8px 0 4px;font-weight:650">GitHub token</div>
+  <div class="muted">Fine-grained token, this repository only, <b>Actions: read and write</b>, <b>Contents: read</b>.
+    Stored in this phone's Safari storage, never sent anywhere but api.github.com.</div>
+  <input id="tokenInput" type="password" placeholder="github_pat_…" autocomplete="off" autocapitalize="off" spellcheck="false">
+  <div style="height:10px"></div>
+  <button id="saveToken" class="primary" style="padding:13px">Save token</button>
+  <div class="muted" style="margin-top:10px">Create one at
+    <a class="link" href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com/settings/personal-access-tokens/new</a>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const OWNER = "poonam-gh", REPO = "youtube-agent", BRANCH = "main";
+const CAP = 6;
+const $ = (id) => document.getElementById(id);
+const state = { runs: [], today: [], busy: false, timer: null };
+
+const token = () => localStorage.getItem("gh_token") || "";
+const ist = (d) => new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Kolkata", hour: "2-digit", minute: "2-digit" }).format(d);
+const dayKey = (d) => new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata", year: "numeric", month: "2-digit", day: "2-digit" }).format(d);
+
+function toast(msg) {
+  const t = $("toast"); t.textContent = msg; t.classList.add("show");
+  clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove("show"), 2400);
+}
+
+async function gh(path, opts = {}) {
+  const r = await fetch("https://api.github.com" + path, {
+    ...opts,
+    headers: {
+      "Authorization": "Bearer " + token(),
+      "Accept": "application/vnd.github+json",
+      "X-GitHub-Api-Version": "2022-11-28",
+      ...(opts.body ? { "Content-Type": "application/json" } : {}),
+    },
+  });
+  if (!r.ok) {
+    let body = "";
+    try { body = (await r.text()).slice(0, 200); } catch {}
+    if (r.status === 401) throw new Error("Token rejected (401). Re-save a token with Actions: read and write.");
+    if (r.status === 403) throw new Error("Forbidden (403). The token needs Actions: write on " + OWNER + "/" + REPO + ".");
+    if (r.status === 404) throw new Error("Not found (404). Check the token's repository access.");
+    throw new Error("GitHub " + r.status + " " + body);
+  }
+  return r.status === 204 ? null : r.json();
+}
+
+async function raw(file) {
+  const url = `https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/${file}?t=${Date.now()}`;
+  const r = await fetch(url, { cache: "no-store" });
+  if (!r.ok) return file.endsWith(".jsonl") ? "" : null;
+  return r.text();
+}
+
+function runState(run) {
+  if (run.status === "completed") return run.conclusion === "success" ? ["green", "Published", "success"] :
+    run.conclusion === "cancelled" ? ["amber", "Cancelled", "cancelled"] : ["red", "Run failed", "failure"];
+  if (run.status === "in_progress") return ["blue", "Publishing now…", "running"];
+  return ["amber", "Queued", "queued"];
+}
+
+function render() {
+  const n = state.today.length;
+  $("todayCount").textContent = n;
+  $("quotaBar").style.width = Math.min(100, (n / CAP) * 100) + "%";
+  $("quotaBar").style.background = n >= CAP ? "var(--green)" : "var(--red)";
+  $("quotaNote").textContent = n >= CAP
+    ? "Daily limit reached — 6 of 6 uploaded."
+    : `YouTube's API allows ${CAP} uploads a day. ${CAP - n} left.`;
+
+  const run = state.runs[0];
+  if (run) {
+    const [color, title, word] = runState(run);
+    $("statusDot").className = "dot " + color;
+    $("statusTitle").textContent = title;
+    $("statusSub").textContent = `${(run.display_title || run.name || "run")} · ${word} · ${ist(new Date(run.created_at))} IST`;
+  } else {
+    $("statusDot").className = "dot";
+    $("statusTitle").textContent = token() ? "No runs yet" : "Token not set";
+    $("statusSub").textContent = token() ? "Trigger one from the buttons." : "Add a GitHub token below to start.";
+  }
+
+  $("todayList").innerHTML = state.today.length ? state.today.map(v => `
+    <a class="item" href="${v.url}" target="_blank" rel="noopener">
+      <span class="grow"><span class="t">${esc(v.title)}</span><span class="s">${v.time} IST · youtube.com/shorts/${v.id}</span></span>
+      <span class="chev">▸</span>
+    </a>`).join("") : `<div class="empty">Nothing published today.</div>`;
+
+  $("runsList").innerHTML = state.runs.length ? state.runs.slice(0, 8).map(r => {
+    const [color, , word] = runState(r);
+    return `<a class="item" href="${r.html_url}" target="_blank" rel="noopener">
+      <span class="dot ${color}"></span>
+      <span class="grow"><span class="t">${esc(r.display_title || r.name || "run")}</span>
+      <span class="s">${word} · ${ist(new Date(r.created_at))} IST</span></span>
+      <span class="chev">▸</span></a>`;
+  }).join("") : `<div class="empty">No runs yet.</div>`;
+
+  $("setupCard").classList.toggle("hide", !!token());
+  $("refreshBtn").classList.toggle("hide", !token());
+  for (const b of document.querySelectorAll("[data-fire]")) b.disabled = state.busy || !token();
+}
+
+const esc = (s) => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+async function refresh() {
+  if (!token()) { render(); return; }
+  try {
+    const [runs, pub] = await Promise.all([
+      gh(`/repos/${OWNER}/${REPO}/actions/workflows/daily.yml/runs?per_page=12`),
+      raw("published.jsonl"),
+    ]);
+    state.runs = runs.workflow_runs || [];
+    const todayKey = dayKey(new Date());
+    state.today = pub.split("\n").filter(Boolean).map(l => { try { return JSON.parse(l); } catch { return null; } })
+      .filter(v => v && v.published_at && dayKey(new Date(v.published_at)) === todayKey)
+      .sort((a, b) => new Date(a.published_at) - new Date(b.published_at))
+      .map(v => ({ id: v.id, title: v.title, url: `https://www.youtube.com/shorts/${v.id}`, time: ist(new Date(v.published_at)) }));
+  } catch (e) {
+    state.runs = []; state.today = [];
+    $("statusDot").className = "dot red";
+    $("statusTitle").textContent = "Can't reach GitHub";
+    $("statusSub").textContent = e.message;
+    toast(e.message);
+  }
+  render();
+}
+
+async function dispatch(renderOnly) {
+  return gh(`/repos/${OWNER}/${REPO}/actions/workflows/daily.yml/dispatches`, {
+    method: "POST",
+    body: JSON.stringify({ ref: BRANCH, inputs: { render_only: !!renderOnly } }),
+  });
+}
+
+async function fire(count) {
+  if (!token() || state.busy) return;
+  state.busy = true; render();
+  const label = count === 0 ? "Starting a render-only run…" : count === 1 ? "Starting one publish run…" : `Starting ${count} publish runs…`;
+  $("busy").textContent = label;
+  try {
+    if (count === 0) await dispatch(true);
+    else for (let i = 0; i < count; i++) {
+      await dispatch(false);
+      if (i < count - 1) { $("busy").textContent = `Started ${i + 1} of ${count}…`; await new Promise(r => setTimeout(r, 25000)); }
+    }
+    toast(count === 0 ? "Render run started" : count === 1 ? "Publish run started" : `${count} runs started`);
+  } catch (e) {
+    toast(e.message);
+    $("statusDot").className = "dot red";
+    $("statusTitle").textContent = "Could not start the run";
+    $("statusSub").textContent = e.message;
+  }
+  state.busy = false;
+  $("busy").textContent = "";
+  await refresh();
+  clearTimeout(state.timer);
+  state.timer = setTimeout(refresh, 20000);
+}
+
+$("saveToken").addEventListener("click", async () => {
+  const v = $("tokenInput").value.trim();
+  if (!v) { toast("Paste a token first"); return; }
+  localStorage.setItem("gh_token", v);
+  $("tokenInput").value = "";
+  toast("Token saved");
+  await refresh();
+});
+
+$("refreshBtn").addEventListener("click", refresh);
+for (const b of document.querySelectorAll("[data-fire]")) b.addEventListener("click", () => fire(Number(b.dataset.fire)));
+
+document.addEventListener("visibilitychange", () => { if (!document.hidden) refresh(); });
+refresh();
+setInterval(() => { if (!document.hidden && token()) refresh(); }, 60000);
+</script>
+</body>
+</html>
