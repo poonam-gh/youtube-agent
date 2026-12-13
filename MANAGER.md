@@ -61,8 +61,11 @@ they are the variety act, not the engine.
 
 ## 4. Decisions
 
-1. **Split the 6 daily slots 4 history/money, 2 body.** History carries subs and
-   hours; body keeps the "what happens if" identity and broad reach.
+1. **Split the 6 daily slots 3 history shorts, 2 body shorts, 1 long-form.** History
+   carries subs and hours; body keeps the "what happens if" identity and broad reach;
+   the single long-form is the watch-hour engine. 6 uploads is also the hard API
+   ceiling (9,600 of 10,000 quota units) — a 7th upload needs a second API project,
+   which is a policy risk we are not taking.
 2. **Packaging is now the top priority.** Several top videos carry hashtag
    stuffing in the *title* ("In 1914,They Mailed a 5-Year-Old for 53 Cents
    #storytime #history ..."). Titles are truncated in the Shorts player and it
@@ -127,3 +130,35 @@ in the last 97 uploads.
   and write one sentence on why each won or lost.
 - **Friday:** kill the worst-performing format of the week, double the best.
 - **Monthly:** compare sub conversion and median views/video against §6.
+
+## 8. Long-form lane (added 2026-12-14)
+
+One 8–12 minute 16:9 video per day, lane B only, same sourcing rule as shorts: every
+claim carries a real citation, and a fact we cannot source does not ship.
+
+Why: a single 10-minute view is worth ~20 short views of watch time. 700 views on one
+long video ≈ 117 hours — half of a month's current total from one upload. This is the
+only realistic route to the 3,000-hour gate inside 90 days.
+
+Daily mix is therefore **3 history shorts + 2 body shorts + 1 long-form = 6 uploads**
+(9,600 quota units). First subject: the invention and spread of money, which ties into
+the channel's best-performing shorts (cowrie money, playing-card money, the anna
+coin) and to a live demand signal: "how did money come about".
+
+## 9. Title cleanup log — 2026-12-14
+
+15 of the worst titles were rewritten (hashtags moved out of titles, over-long titles
+shortened, one ungrammatical title fixed). Descriptions and thumbnails untouched.
+Every change is recorded in `title-fixes.jsonl`; `channel-index.json` was updated to
+match so the duplicate gate reads the same titles YouTube shows.
+
+45 titles still exceed the new rule. The remaining 30 wait for a second pass, because
+several are weak after stripping ("Fairies") and need the video watched before
+rewriting.
+
+Two pairs are the *same story* published twice and should be resolved before more
+work goes into either: the Eiffel Tower sale (O_5TBR-fWYI and CZ_-0BuFVSs) and the
+Emu War (TfUp2wg63Bk and zqTd9TgwzRo). Also present: two stray uploads that are not
+channel content at all, `87Rgp7U5mCg` ("Shorts", software-engineer tags) and
+`2B0UU2t1uho` ("Bigdata"). Recommend unlisting all four — they feed the algorithm a
+confused topical signal.
