@@ -44,8 +44,12 @@
     align-items: center; gap: 12px; font-weight: 650; }
   button:active { transform: scale(.985); }
   button.primary { background: var(--red); border-color: var(--red); color: #fff; justify-content: center; }
-  button:disabled { opacity: .5; }
-  button small { display: block; font-weight: 400; font-size: 12px; color: var(--dim); }
+  button:disabled { opacity: .5; }  button small { display: block; font-weight: 400; font-size: 12px; color: var(--dim); }
+  a.ghlink { font: inherit; color: var(--dim); border: 1px dashed var(--line); background: transparent;
+    border-radius: 14px; padding: 14px 16px; width: 100%; text-align: left; display: flex;
+    gap: 12px; font-weight: 600; text-decoration: none; font-size: 14px; }
+  a.ghlink small { display: block; font-weight: 400; font-size: 12px; color: #6a6a70; }
+  a.ghlink:active { transform: scale(.985); }
   button.primary small { color: rgba(255,255,255,.85); }
   .stack { display: grid; gap: 10px; }
   h2 { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--dim);
@@ -109,6 +113,10 @@
   <button class="primary" data-fire="1"><span>Publish one now<small>render + upload on GitHub</small></span></button>
   <button data-fire="3"><span>Publish three now<small>three topics, uploaded one after another</small></span></button>
   <button data-fire="0"><span>Render only<small>no upload — check the video first</small></span></button>
+  <a class="ghlink" href="https://github.com/poonam-gh/youtube-agent/actions/workflows/daily.yml"
+     target="_blank" rel="noopener">
+    <span>Run on GitHub instead<small>no token needed — tap Run workflow there</small></span>
+  </a>
 </div>
 <div class="muted" id="busy" style="margin-top:10px"></div>
 
@@ -138,9 +146,25 @@
 const OWNER = "poonam-gh", REPO = "youtube-agent", BRANCH = "main";
 const CAP = 6;
 const $ = (id) => document.getElementById(id);
-const state = { runs: [], today: [], busy: false, timer: null, err: null };
+const state = { runs: [], today: [], busy: false, timer: null, err: null, reason: "" };
 
-const token = () => localStorage.getItem("gh_token") || "";
+const token = () => (localStorage.getItem("gh_token") || "").replace(/[\s\u200b\ufeff]+/g, "");
+
+// GitHub's two token formats have fixed lengths. If the stored value is the
+// wrong length it was cut short by a copy-paste, and GitHub answers 401.
+function tokenProblem(t) {
+  if (!t) return "No token saved.";
+  if (t.startsWith("github_pat_")) {
+    if (t.length >= 90) return "";
+    return `That fine-grained token is only ${t.length} characters. Real ones are about 93 — the copy got cut short. Use the copy button next to the token, then paste it here.`;
+  }
+  if (t.startsWith("ghp_")) {
+    if (t.length === 40) return "";
+    return `That classic token is ${t.length} characters. Real ones are 40 — the copy got cut short.`;
+  }
+  if (t.startsWith("gho_") || t.startsWith("ghu_") || t.startsWith("ghs_")) return "";
+  return `"${t.slice(0, 12)}…" is not a GitHub token — they start github_pat_ (fine-grained) or ghp_ (classic).`;
+}
 const ist = (d) => new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Kolkata", hour: "2-digit", minute: "2-digit" }).format(d);
 const dayKey = (d) => new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata", year: "numeric", month: "2-digit", day: "2-digit" }).format(d);
 
@@ -184,6 +208,21 @@ function runState(run) {
   return ["amber", "Queued", "queued"];
 }
 
+// A run that "failed" in 48 seconds never rendered anything: it died at the
+// credential guard. Say that, instead of leaving a bare "Run failed".
+async function failureReason(run) {
+  if (!run || run.status !== "completed") return "";
+  if (run.conclusion === "success" || run.conclusion === "cancelled") return "";
+  try {
+    const jobs = await gh(`/repos/${OWNER}/${REPO}/actions/runs/${run.id}/jobs`);
+    const steps = (jobs.jobs || []).flatMap(j => j.steps || []);
+    if (steps.some(s => /credentials/i.test(s.name) && s.conclusion === "failure"))
+      return "the runner has no YouTube credentials, so it declined to render (no topic burned). Add YT_REFRESH_TOKEN — see SETUP-5X.md";
+    const dead = steps.find(s => s.conclusion === "failure");
+    return dead ? `it stopped at “${dead.name}”` : "";
+  } catch { return ""; }
+}
+
 function render() {
   const n = state.today.length;
   $("todayCount").textContent = n;
@@ -196,13 +235,13 @@ function render() {
   const run = state.runs[0];
   if (state.err) {
     $("statusDot").className = "dot red";
-    $("statusTitle").textContent = "GitHub rejected the token";
+    $("statusTitle").textContent = /401/.test(state.err) ? "GitHub rejected the token" : "Can't reach GitHub";
     $("statusSub").textContent = state.err;
   } else if (run) {
     const [color, title, word] = runState(run);
     $("statusDot").className = "dot " + color;
     $("statusTitle").textContent = title;
-    $("statusSub").textContent = `${(run.display_title || run.name || "run")} · ${word} · ${ist(new Date(run.created_at))} IST`;
+    $("statusSub").textContent = `${(run.display_title || run.name || "run")} · ${word} · ${ist(new Date(run.created_at))} IST${state.reason ? " — " + state.reason : ""}`;
   } else {
     $("statusDot").className = "dot";
     $("statusTitle").textContent = token() ? "No runs yet" : "Token not set";
@@ -241,6 +280,7 @@ async function refresh() {
     ]);
     state.err = null;
     state.runs = runs.workflow_runs || [];
+    state.reason = await failureReason(state.runs[0]);
     const todayKey = dayKey(new Date());
     state.today = pub.split("\n").filter(Boolean).map(l => { try { return JSON.parse(l); } catch { return null; } })
       .filter(v => v && v.published_at && dayKey(new Date(v.published_at)) === todayKey)
@@ -290,6 +330,8 @@ async function checkToken() {
   const t = token();
   const lines = [`token: ${shape(t)}`];
   if (!t) { showDiag(lines); return; }
+  const bad = tokenProblem(t);
+  if (bad) { lines.push(`✗ ${bad}`); showDiag(lines); return; }
   const me = await probe("/user");
   lines.push(me.status === 200 ? `whoami → 200 (${me.json.login})` : `whoami → ${me.status} ${me.msg}`);
   const repo = await probe(`/repos/${OWNER}/${REPO}`);
@@ -338,10 +380,17 @@ async function fire(count) {
 }
 
 $("saveToken").addEventListener("click", async () => {
-  const v = $("tokenInput").value.trim();
+  const v = $("tokenInput").value.replace(/[\s\u200b\ufeff]+/g, "");
   if (!v) { toast("Paste a token first"); return; }
+  const bad = tokenProblem(v);
   localStorage.setItem("gh_token", v);
   $("tokenInput").value = "";
+  if (bad) {
+    toast(bad);
+    showDiag([`token: ${shape(v)}`, bad]);
+    $("diag").scrollIntoView({ block: "center" });
+    return;
+  }
   toast("Token saved");
   await refresh();
   await checkToken();
