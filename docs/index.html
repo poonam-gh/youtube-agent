@@ -58,6 +58,7 @@
     border: 1px solid var(--line); border-radius: 14px; margin-bottom: 8px; text-decoration: none; color: inherit; }
   .item .t { font-size: 14px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .item .s { font-size: 12px; color: var(--dim); }
+  .item .t, .item .s { display: block; }
   .item .chev { color: #6a6a70; font-size: 18px; }
   .empty { color: var(--dim); font-size: 14px; padding: 6px 2px 10px; }
   input { width: 100%; font: inherit; color: var(--ink); background: var(--card2);
@@ -87,7 +88,7 @@
     <p>MindBursting · Inside Out 2D</p>
   </div>
   <div class="grow"></div>
-  <span class="ver" id="ver">v5</span>
+  <span class="ver" id="ver">v6</span>
   <a href="https://www.youtube.com/@MindBursting/shorts" target="_blank" rel="noopener">Channel</a>
 </header>
 
@@ -170,7 +171,9 @@ function tokenProblem(t) {
   return `"${t.slice(0, 12)}…" is not a GitHub token — they start github_pat_ (fine-grained) or ghp_ (classic).`;
 }
 const ist = (d) => new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Kolkata", hour: "2-digit", minute: "2-digit" }).format(d);
-const dayKey = (d) => new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata", year: "numeric", month: "2-digit", day: "2-digit" }).format(d);
+// YouTube resets the 10,000-unit quota at midnight Pacific, not midnight IST,
+// so a video uploaded at 02:30 IST already belongs to the previous quota day.
+const dayKey = (d) => new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles", year: "numeric", month: "2-digit", day: "2-digit" }).format(d);
 
 function toast(msg) {
   const t = $("toast"); t.textContent = msg; t.classList.add("show");
@@ -233,8 +236,8 @@ function render() {
   $("quotaBar").style.width = Math.min(100, (n / CAP) * 100) + "%";
   $("quotaBar").style.background = n >= CAP ? "var(--green)" : "var(--red)";
   $("quotaNote").textContent = n >= CAP
-    ? "Daily limit reached — 6 of 6 uploaded."
-    : `YouTube's API allows ${CAP} uploads a day. ${CAP - n} left.`;
+    ? `Daily limit reached — ${CAP} of ${CAP} uploaded since midnight Pacific.`
+    : `${n} of ${CAP} uploaded since midnight Pacific. ${CAP - n} left.`;
 
   const run = state.runs[0];
   if (state.err) {
