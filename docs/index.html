@@ -87,7 +87,7 @@
     <p>MindBursting · Inside Out 2D</p>
   </div>
   <div class="grow"></div>
-  <span class="ver" id="ver">v4</span>
+  <span class="ver" id="ver">v5</span>
   <a href="https://www.youtube.com/@MindBursting/shorts" target="_blank" rel="noopener">Channel</a>
 </header>
 
@@ -276,15 +276,15 @@ function render() {
 const esc = (s) => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
 async function refresh() {
-  if (!token()) { render(); return; }
   try {
+    // published.jsonl is public — show today's real uploads even before a token is saved
     const [runs, pub] = await Promise.all([
-      gh(`/repos/${OWNER}/${REPO}/actions/workflows/daily.yml/runs?per_page=12`),
+      token() ? gh(`/repos/${OWNER}/${REPO}/actions/workflows/daily.yml/runs?per_page=12`) : Promise.resolve({ workflow_runs: [] }),
       raw("published.jsonl"),
     ]);
     state.err = null;
     state.runs = runs.workflow_runs || [];
-    state.reason = await failureReason(state.runs[0]);
+    state.reason = state.runs.length ? await failureReason(state.runs[0]) : "";
     const todayKey = dayKey(new Date());
     state.today = pub.split("\n").filter(Boolean).map(l => { try { return JSON.parse(l); } catch { return null; } })
       .filter(v => v && v.published_at && dayKey(new Date(v.published_at)) === todayKey)
