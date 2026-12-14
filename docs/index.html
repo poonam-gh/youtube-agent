@@ -66,6 +66,11 @@
     border-radius: 99px; font-size: 13px; opacity: 0; pointer-events: none; transition: all .25s ease; max-width: 88vw; }
   .toast.show { opacity: 1; transform: translate(-50%, 0); }
   .hide { display: none !important; }
+  .diag { margin-top: 12px; font: 12px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace;
+    background: var(--card2); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px;
+    white-space: pre-wrap; word-break: break-word; color: var(--dim); }
+  .diag b { color: var(--ink); font-weight: 700; }
+  .ok { color: var(--green); } .bad { color: var(--red); } .warn { color: var(--amber); }
 </style>
 </head>
 <body>
@@ -94,8 +99,10 @@
       <div id="statusTitle" style="font-weight:650">Loading…</div>
       <div class="muted" id="statusSub">Reading GitHub</div>
     </div>
+    <button class="hide" id="checkBtn" style="width:auto;padding:10px 14px;border-radius:12px">Check</button>
     <button class="hide" id="refreshBtn" style="width:auto;padding:10px 14px;border-radius:12px">↻</button>
   </div>
+  <div id="diag" class="diag hide"></div>
 </div>
 
 <div class="stack" id="actions">
@@ -115,7 +122,8 @@
   <div class="label">Setup · once</div>
   <div style="margin:8px 0 4px;font-weight:650">GitHub token</div>
   <div class="muted">Fine-grained token, this repository only, <b>Actions: read and write</b>, <b>Contents: read</b>.
-    Stored in this phone's Safari storage, never sent anywhere but api.github.com.</div>
+    Stored in this browser's storage, never sent anywhere but api.github.com.<br><br>
+    Simpler if fine-grained keeps failing: a <b>classic</b> token with the <b>repo</b> and <b>workflow</b> scopes.</div>
   <input id="tokenInput" type="password" placeholder="github_pat_…" autocomplete="off" autocapitalize="off" spellcheck="false">
   <div style="height:10px"></div>
   <button id="saveToken" class="primary" style="padding:13px">Save token</button>
@@ -130,7 +138,7 @@
 const OWNER = "poonam-gh", REPO = "youtube-agent", BRANCH = "main";
 const CAP = 6;
 const $ = (id) => document.getElementById(id);
-const state = { runs: [], today: [], busy: false, timer: null };
+const state = { runs: [], today: [], busy: false, timer: null, err: null };
 
 const token = () => localStorage.getItem("gh_token") || "";
 const ist = (d) => new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Kolkata", hour: "2-digit", minute: "2-digit" }).format(d);
@@ -186,7 +194,11 @@ function render() {
     : `YouTube's API allows ${CAP} uploads a day. ${CAP - n} left.`;
 
   const run = state.runs[0];
-  if (run) {
+  if (state.err) {
+    $("statusDot").className = "dot red";
+    $("statusTitle").textContent = "GitHub rejected the token";
+    $("statusSub").textContent = state.err;
+  } else if (run) {
     const [color, title, word] = runState(run);
     $("statusDot").className = "dot " + color;
     $("statusTitle").textContent = title;
@@ -214,6 +226,7 @@ function render() {
 
   $("setupCard").classList.toggle("hide", !!token());
   $("refreshBtn").classList.toggle("hide", !token());
+  $("checkBtn").classList.toggle("hide", !token());
   for (const b of document.querySelectorAll("[data-fire]")) b.disabled = state.busy || !token();
 }
 
@@ -226,6 +239,7 @@ async function refresh() {
       gh(`/repos/${OWNER}/${REPO}/actions/workflows/daily.yml/runs?per_page=12`),
       raw("published.jsonl"),
     ]);
+    state.err = null;
     state.runs = runs.workflow_runs || [];
     const todayKey = dayKey(new Date());
     state.today = pub.split("\n").filter(Boolean).map(l => { try { return JSON.parse(l); } catch { return null; } })
@@ -234,12 +248,61 @@ async function refresh() {
       .map(v => ({ id: v.id, title: v.title, url: `https://www.youtube.com/shorts/${v.id}`, time: ist(new Date(v.published_at)) }));
   } catch (e) {
     state.runs = []; state.today = [];
-    $("statusDot").className = "dot red";
-    $("statusTitle").textContent = "Can't reach GitHub";
-    $("statusSub").textContent = e.message;
+    state.err = e.message;
+    if (/401/.test(e.message)) checkToken();
     toast(e.message);
   }
   render();
+}
+
+// ── token diagnostics ─────────────────────────────────────────────────────
+async function probe(path) {
+  try {
+    const r = await fetch("https://api.github.com" + path, { headers: {
+      "Authorization": "Bearer " + token(),
+      "Accept": "application/vnd.github+json",
+      "X-GitHub-Api-Version": "2022-11-28" } });
+    let j = null, txt = "";
+    try { txt = await r.text(); j = JSON.parse(txt); } catch {}
+    return { status: r.status, msg: (j && j.message) || txt.slice(0, 140) || "", json: j };
+  } catch (e) { return { status: 0, msg: "network: " + e.message, json: null }; }
+}
+
+function shape(t) {
+  if (!t) return "none saved";
+  const kind = t.startsWith("github_pat_") ? "fine-grained"
+    : t.startsWith("ghp_") ? "classic"
+    : t.startsWith("github_pat") ? "malformed (missing underscore?)" : "unrecognised prefix";
+  return `${kind}, ${t.length} chars`;
+}
+
+function showDiag(lines) {
+  const d = $("diag");
+  d.classList.remove("hide");
+  d.innerHTML = lines.map(l => {
+    const bad = /→ (401|403|404|0)|bad credentials|not accessible/i.test(l);
+    const good = /→ 200/.test(l);
+    return `<div class="${bad ? "bad" : good ? "ok" : ""}">${esc(l)}</div>`;
+  }).join("");
+}
+
+async function checkToken() {
+  const t = token();
+  const lines = [`token: ${shape(t)}`];
+  if (!t) { showDiag(lines); return; }
+  const me = await probe("/user");
+  lines.push(me.status === 200 ? `whoami → 200 (${me.json.login})` : `whoami → ${me.status} ${me.msg}`);
+  const repo = await probe(`/repos/${OWNER}/${REPO}`);
+  lines.push(repo.status === 200
+    ? `repo → 200 (push: ${repo.json.permissions && repo.json.permissions.push})`
+    : `repo → ${repo.status} ${repo.msg}`);
+  const wf = await probe(`/repos/${OWNER}/${REPO}/actions/workflows`);
+  lines.push(wf.status === 200 ? `workflows → 200 (${wf.json.total_count} found)` : `workflows → ${wf.status} ${wf.msg}`);
+  lines.push(repo.status === 401 || me.status === 401
+    ? "verdict: the token value itself is being refused — create a new one and paste it immediately"
+    : wf.status === 403 ? "verdict: token is valid but lacks Actions: read and write"
+    : "verdict: token and repo look reachable");
+  showDiag(lines);
 }
 
 async function dispatch(renderOnly) {
@@ -281,9 +344,11 @@ $("saveToken").addEventListener("click", async () => {
   $("tokenInput").value = "";
   toast("Token saved");
   await refresh();
+  await checkToken();
 });
 
 $("refreshBtn").addEventListener("click", refresh);
+$("checkBtn").addEventListener("click", checkToken);
 for (const b of document.querySelectorAll("[data-fire]")) b.addEventListener("click", () => fire(Number(b.dataset.fire)));
 
 document.addEventListener("visibilitychange", () => { if (!document.hidden) refresh(); });
