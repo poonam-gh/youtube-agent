@@ -1,19 +1,15 @@
 name: daily
 
-# Five Shorts a day, unattended: pick the next queued video, gate it against the
-# channel's back catalogue, render, upload, and record the result.
+# Manual-only pipeline (formerly a 5x/day schedule).
 #
 # Publishing: YT_CLIENT_ID + YT_CLIENT_SECRET + YT_REFRESH_TOKEN (see
 # scripts/yt_auth.py) uploads straight to YouTube from the runner. Without them
 # the run falls back to the PUBLISH_URL relay, or renders and keeps an artifact.
 
+# Schedule removed 2026-12-15: this workflow was firing 5x/day with no YouTube
+# credentials (28 of 30 runs failed at the guard) and its topic queue is empty.
+# Publishing runs from the local agent + Zapier instead. Manual dispatch only.
 on:
-  schedule:
-    - cron: "30 2 * * *"         # 08:00 Asia/Kolkata
-    - cron: "30 6 * * *"         # 12:00
-    - cron: "30 10 * * *"        # 16:00
-    - cron: "30 14 * * *"        # 20:00
-    - cron: "30 18 * * *"        # 00:00
   workflow_dispatch:
     inputs:
       render_only:
