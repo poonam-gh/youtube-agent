@@ -1,7 +1,7 @@
 {
   "channel": "MindBursting",
   "channel_id": "UCaeSOBrvBV4k9Y3VNHmBQhQ",
-  "count": 100,
+  "count": 101,
   "videos": [
     {
       "id": "mOYzaN-qDM8",
@@ -133,7 +133,7 @@
     },
     {
       "id": "qtxjl59rAWg",
-      "title": "Peter the Great Taxed Beards — And It Worked"
+      "title": "Peter the Great Taxed Beards \u2014 And It Worked"
     },
     {
       "id": "Kn0ziVy8CwY",
@@ -402,6 +402,10 @@
     {
       "id": "A-ghs6wWMFM",
       "title": "What Happens If You Never Brush Your Teeth?"
+    },
+    {
+      "id": "hEx9xYVhlik",
+      "title": "What Did People Use Before Soap?"
     }
   ]
 }
