@@ -108,6 +108,10 @@ def main():
                         offset = end + 1
                         break
                 except urllib.error.HTTPError as e:
+                    if e.code == 308:
+                        # Resume Incomplete: this chunk was stored, more bytes are expected.
+                        offset = end + 1
+                        break
                     if e.code in (500, 502, 503, 504) and attempt < 4:
                         continue
                     raise SystemExit(f"chunk failed at {offset}: HTTP {e.code} {e.read().decode()}")
