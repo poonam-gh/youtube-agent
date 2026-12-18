@@ -62,6 +62,51 @@ def same_topic(a: set, b: set) -> float:
     return jaccard
 
 
+# Core-topic keywords: sharing one of these means the same subject even when the
+# wording differs ("Hold In Your Pee" vs "Don't Pee When You Need To").
+TOPIC_GROUPS = [
+    {"pee", "urine", "urinate", "urinating", "peeing"},
+    {"gum"},
+    {"sunscreen", "sunblock", "spf"},
+    {"coffee", "caffeine", "espresso"},
+    {"milk", "dairy"},
+    {"chili", "chilli", "chili", "capsaicin", "pepper", "peppers"},
+    {"microwave"},
+    {"garlic"},
+    {"banana", "bananas"},
+    {"egg", "eggs"},
+    {"onion", "onions"},
+    {"energy", "drink", "drinks"},
+    {"water"},
+    {"shower"},
+    {"hair", "shampoo"},
+    {"teeth", "tooth", "toothpaste", "brush"},
+    {"nail", "nails"},
+    {"neck"},
+    {"knuckle", "knuckles"},
+    {"headphone", "headphones", "earphones", "earbuds"},
+    {"phone", "smartphone"},
+]
+TOPIC_GROUP_THRESHOLD = 3  # ignore overly generic groups like water/energy
+
+
+def topic_tokens(title: str) -> set:
+    t = title.split("#")[0]
+    t = unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()
+    t = re.sub(r"[^a-z0-9 ]+", " ", t)
+    return set(t.split())
+
+
+def same_core_topic(a: str, b: str) -> bool:
+    ta, tb = topic_tokens(a), topic_tokens(b)
+    for g in TOPIC_GROUPS:
+        if len(g) >= TOPIC_GROUP_THRESHOLD:
+            continue
+        if (ta & g) and (tb & g):
+            return True
+    return False
+
+
 THRESHOLD = 0.6
 
 
@@ -76,6 +121,8 @@ def check(title: str, index: list) -> list:
     hits = []
     for v in index:
         score = same_topic(key, normalise(v["title"]))
+        if score < THRESHOLD and same_core_topic(title, v["title"]):
+            score = 0.85
         if score >= THRESHOLD:
             hits.append({**v, "score": round(score, 2)})
     return sorted(hits, key=lambda h: -h["score"])
@@ -90,7 +137,7 @@ def clusters(index: list) -> list:
         for b in index[i + 1:]:
             if b["id"] in seen:
                 continue
-            if same_topic(normalise(a["title"]), normalise(b["title"])) >= THRESHOLD:
+            if same_topic(normalise(a["title"]), normalise(b["title"])) >= THRESHOLD or same_core_topic(a["title"], b["title"]):
                 group.append(b)
                 seen.add(b["id"])
         if len(group) > 1:
