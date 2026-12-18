@@ -76,10 +76,7 @@ TOPIC_GROUPS = [
     {"banana", "bananas"},
     {"egg", "eggs"},
     {"onion", "onions"},
-    {"energy", "drink", "drinks"},
-    {"water"},
     {"shower"},
-    {"hair", "shampoo"},
     {"teeth", "tooth", "toothpaste", "brush"},
     {"nail", "nails"},
     {"neck"},
@@ -87,7 +84,6 @@ TOPIC_GROUPS = [
     {"headphone", "headphones", "earphones", "earbuds"},
     {"phone", "smartphone"},
 ]
-TOPIC_GROUP_THRESHOLD = 3  # ignore overly generic groups like water/energy
 
 
 def topic_tokens(title: str) -> set:
@@ -100,8 +96,6 @@ def topic_tokens(title: str) -> set:
 def same_core_topic(a: str, b: str) -> bool:
     ta, tb = topic_tokens(a), topic_tokens(b)
     for g in TOPIC_GROUPS:
-        if len(g) >= TOPIC_GROUP_THRESHOLD:
-            continue
         if (ta & g) and (tb & g):
             return True
     return False
