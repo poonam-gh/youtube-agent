@@ -1,7 +1,7 @@
 {
   "channel": "MindBursting",
   "channel_id": "UCaeSOBrvBV4k9Y3VNHmBQhQ",
-  "count": 120,
+  "count": 121,
   "videos": [
     {
       "id": "mOYzaN-qDM8",
@@ -483,6 +483,10 @@
       "id": "u4kcK098knQ",
       "title": "What happens if you sleep six hours a night",
       "date": "2026-12-19"
+    },
+    {
+      "id": "PBBibIyNk0w",
+      "title": "Late Night Passenger"
     }
   ]
 }
