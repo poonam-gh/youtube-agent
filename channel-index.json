@@ -1,7 +1,7 @@
 {
   "channel": "MindBursting",
   "channel_id": "UCaeSOBrvBV4k9Y3VNHmBQhQ",
-  "count": 123,
+  "count": 124,
   "videos": [
     {
       "id": "mOYzaN-qDM8",
@@ -497,6 +497,11 @@
       "id": "DapHAdSVUs4",
       "title": "What did people use before alarm clocks?",
       "date": "2026-12-20"
+    },
+    {
+      "id": "sWIbWCyKQ3o",
+      "title": "Why did people sleep in two shifts?",
+      "date": "2026-12-21"
     }
   ]
 }
