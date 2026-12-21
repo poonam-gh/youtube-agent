@@ -1,7 +1,7 @@
 {
   "channel": "MindBursting",
   "channel_id": "UCaeSOBrvBV4k9Y3VNHmBQhQ",
-  "count": 129,
+  "count": 130,
   "videos": [
     {
       "id": "mOYzaN-qDM8",
@@ -526,6 +526,11 @@
     {
       "id": "5e3VD2H57jA",
       "title": "What happens if you eat eggs every day?",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "BpOkmFCYl3A",
+      "title": "What happens if you eat too much protein?",
       "date": "2026-12-21"
     }
   ]
