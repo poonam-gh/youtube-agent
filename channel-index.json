@@ -1,7 +1,7 @@
 {
   "channel": "MindBursting",
   "channel_id": "UCaeSOBrvBV4k9Y3VNHmBQhQ",
-  "count": 128,
+  "count": 129,
   "videos": [
     {
       "id": "mOYzaN-qDM8",
@@ -521,6 +521,11 @@
     {
       "id": "s5p3MikxGys",
       "title": "What happens if you drink tea every day?",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "5e3VD2H57jA",
+      "title": "What happens if you eat eggs every day?",
       "date": "2026-12-21"
     }
   ]
