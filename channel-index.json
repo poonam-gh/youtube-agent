@@ -1,7 +1,7 @@
 {
   "channel": "MindBursting",
   "channel_id": "UCaeSOBrvBV4k9Y3VNHmBQhQ",
-  "count": 130,
+  "count": 131,
   "videos": [
     {
       "id": "mOYzaN-qDM8",
@@ -531,6 +531,11 @@
     {
       "id": "BpOkmFCYl3A",
       "title": "What happens if you eat too much protein?",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "xgKQTkkz7I8",
+      "title": "What happens if you never eat vegetables?",
       "date": "2026-12-21"
     }
   ]
