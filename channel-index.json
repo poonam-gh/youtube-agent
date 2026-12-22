@@ -1,7 +1,7 @@
 {
   "channel": "MindBursting",
   "channel_id": "UCaeSOBrvBV4k9Y3VNHmBQhQ",
-  "count": 149,
+  "count": 150,
   "videos": [
     {
       "id": "mOYzaN-qDM8",
@@ -618,6 +618,11 @@
     {
       "id": "n5wjTu8grXU",
       "title": "Lila's Sweet Surprise"
+    },
+    {
+      "id": "95iIUUpNnB0",
+      "title": "The kid who sold his little brother's homework as a startup",
+      "date": "2026-12-22"
     }
   ]
 }
