@@ -1,7 +1,7 @@
 {
   "channel": "MindBursting",
   "channel_id": "UCaeSOBrvBV4k9Y3VNHmBQhQ",
-  "count": 144,
+  "count": 145,
   "videos": [
     {
       "id": "mOYzaN-qDM8",
@@ -596,6 +596,11 @@
     {
       "id": "gR32pL94NAs",
       "title": "Missing Masterpiece"
+    },
+    {
+      "id": "7k4exUikysA",
+      "title": "The cat who learned to order pizza (and kept forgetting the address)",
+      "date": "2026-12-22"
     }
   ]
 }
