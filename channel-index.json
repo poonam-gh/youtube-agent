@@ -1,7 +1,7 @@
 {
   "channel": "MindBursting",
   "channel_id": "UCaeSOBrvBV4k9Y3VNHmBQhQ",
-  "count": 153,
+  "count": 154,
   "videos": [
     {
       "id": "mOYzaN-qDM8",
@@ -637,6 +637,11 @@
     {
       "id": "GL2bSPBCpGY",
       "title": "What happened to the town that disappeared overnight",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "MCdZVP1JqMs",
+      "title": "How were the pyramids built",
       "date": "2026-12-23"
     }
   ]
