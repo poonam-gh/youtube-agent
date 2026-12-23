@@ -1,7 +1,7 @@
 {
   "channel": "MindBursting",
   "channel_id": "UCaeSOBrvBV4k9Y3VNHmBQhQ",
-  "count": 152,
+  "count": 153,
   "videos": [
     {
       "id": "mOYzaN-qDM8",
@@ -632,6 +632,11 @@
     {
       "id": "7lLeZIU0qZk",
       "title": "Why did people believe in the rumours",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "GL2bSPBCpGY",
+      "title": "What happened to the town that disappeared overnight",
       "date": "2026-12-23"
     }
   ]
