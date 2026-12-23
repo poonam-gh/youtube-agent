@@ -1,7 +1,7 @@
 {
   "channel": "MindBursting",
   "channel_id": "UCaeSOBrvBV4k9Y3VNHmBQhQ",
-  "count": 151,
+  "count": 152,
   "videos": [
     {
       "id": "mOYzaN-qDM8",
@@ -627,6 +627,11 @@
     {
       "id": "oZ8Z2pzZ-vA",
       "title": "How did money come about",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "7lLeZIU0qZk",
+      "title": "Why did people believe in the rumours",
       "date": "2026-12-23"
     }
   ]
