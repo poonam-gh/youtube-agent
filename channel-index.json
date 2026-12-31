@@ -1,7 +1,7 @@
 {
   "channel": "MindBursting",
   "channel_id": "UCaeSOBrvBV4k9Y3VNHmBQhQ",
-  "count": 164,
+  "count": 165,
   "videos": [
     {
       "id": "mOYzaN-qDM8",
@@ -684,6 +684,10 @@
     {
       "id": "8wWobxC-fdI",
       "title": "The Tunguska Event (1908)"
+    },
+    {
+      "id": "GqnloCrLvzo",
+      "title": "The Halifax Explosion (1917)"
     }
   ]
 }
