@@ -1,7 +1,7 @@
 {
   "channel": "MindBursting",
   "channel_id": "UCaeSOBrvBV4k9Y3VNHmBQhQ",
-  "count": 165,
+  "count": 166,
   "videos": [
     {
       "id": "mOYzaN-qDM8",
@@ -688,6 +688,10 @@
     {
       "id": "GqnloCrLvzo",
       "title": "The Halifax Explosion (1917)"
+    },
+    {
+      "id": "GX-x4tR2LGg",
+      "title": "The Lost Colony of Roanoke (1590)"
     }
   ]
 }
